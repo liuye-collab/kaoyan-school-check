@@ -1,0 +1,4 @@
+interface:
+  display_name: "择校有据"
+  short_description: "核查目标专业的招生规则、历史数据与反馈，提供带来源的择校记录"
+  default_prompt: "使用 $kaoyan-school-check 核查我的目标院校与专业，区分官方事实、考生反馈和待核实信息，并附原文来源。"

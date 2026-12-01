@@ -1,0 +1,14 @@
+{
+  "name": "kaoyan-school-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "择校有据：带来源的考研择校核查工作台与 AI Skill",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}

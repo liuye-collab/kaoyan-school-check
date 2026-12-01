@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "demo-a", "school": "示例甲大学", "department": "示例学院", "program": "示例专业", "code": "", "study": "full", "year": 2027,
+      "question": "一志愿与调剂如何排名？复试是否隐藏本科信息？", "demo": true,
+      "evidence": [
+        { "id": "demo-a-1", "category": "first", "type": "official", "scope": "program", "year": 2027, "title": "虚构材料：一志愿录取规则", "summary": "【纯演示】假设文件写明一志愿与调剂分别排名。实际产品需要逐条核对官方原文，本示例不对应任何真实学校。", "url": "https://example.com/demo-only", "checked": false, "checkedAt": "2026-12-01" },
+        { "id": "demo-a-2", "category": "interview", "type": "official", "scope": "program", "year": 2026, "title": "虚构材料：上一年复试安排", "summary": "【纯演示】假设上一年采用随机抽签。不能据此确认2027年仍沿用，也不能把抽签解释为隐藏本科信息。", "url": "https://example.com/demo-only", "checked": false, "checkedAt": "2026-12-01" },
+        { "id": "demo-a-3", "category": "scoring", "type": "feedback", "scope": "program", "year": 2027, "title": "虚构反馈：专业课分数偏低", "summary": "【纯演示】一位考生认为分数低于预期。单一个人反馈不能证明评分异常或故意压分。", "url": "https://example.com/demo-only", "checked": false, "checkedAt": "2026-12-01" }
+      ]
+    },
+    { "id": "demo-b", "school": "示例乙大学", "department": "示例学院", "program": "示例专业", "code": "", "study": "full", "year": 2027, "question": "与示例甲项目相比，需要补齐哪些材料？", "demo": true, "evidence": [] }
+  ]
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#125c53">
+  <meta name="description" content="择校有据：把目标院校的招生规则、历史材料和考生反馈放在一起核对。免费开源的考研择校工作台与 AI Skill。">
+  <title>择校有据 · 考研择校核查助手</title>
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">跳到核查工作台</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#"><img src="./assets/logo.svg" width="38" height="38" alt=""><span>择校有据<small>KAOYAN SCHOOL CHECK</small></span></a>
+    <nav aria-label="主导航"><a href="#workspace">核查工作台</a><a href="#how">怎么使用</a><a class="github" href="https://github.com/liuye-collab/kaoyan-school-check" target="_blank" rel="noopener noreferrer">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy"><div class="eyebrow"><span></span> 免费开源 · v0.1 公开测试版</div><h1 id="hero-title">选学校之前，<br>把<span>依据</span>看清楚。</h1><p>“保护一志愿吗？”“复试怎么录取？”<br>把目标专业的规定、名单和反馈，整理成一份可追溯的核查记录。</p><div class="hero-actions"><button class="primary" data-action="new">开始核查我的目标</button><button class="secondary" data-action="demo">看一份演示</button></div><p class="quiet hero-note">网站本地整理材料 · 配套 Skill 联网查证 · 无需注册</p></div>
+      <div class="hero-visual" aria-label="核查报告结构示意">
+        <div class="paper-top"><span class="tiny-icon">✓</span><span>一条判断，一份依据</span><span class="tag">结构示意</span></div>
+        <div class="paper-title">关于你的目标专业</div>
+        <div class="paper-line"><span class="circle teal">✓</span><div><strong>先读官方规则</strong><small>核对年份、学院、专业与学习方式</small></div><span class="line-type">原文</span></div>
+        <div class="paper-line"><span class="circle blue">≡</span><div><strong>再看历年材料</strong><small>统一统计口径，记录变化与缺失</small></div><span class="line-type">历史</span></div>
+        <div class="paper-line"><span class="circle orange">?</span><div><strong>把不确定说清楚</strong><small>个人反馈与可确认事实分别呈现</small></div><span class="line-type">待查</span></div>
+        <div class="paper-foot">信息完整度 ≠ 上岸概率</div>
+      </div>
+    </section>
+    <section class="principles wrap" aria-label="产品能力"><div><strong>5 个维度</strong><span>让关键问题有序可查</span></div><div><strong>来源可追溯</strong><span>每条记录保留原文入口</span></div><div><strong>数据留在本机</strong><span>无账号、无成绩收集</span></div></section>
+    <section id="workspace" class="workspace wrap" aria-labelledby="workspace-title">
+      <div class="section-head"><div><div class="eyebrow">YOUR RESEARCH DESK</div><h2 id="workspace-title">我的择校工作台</h2></div><div class="toolbar"><button class="text-button" id="import-button">导入 JSON</button><button class="text-button" id="backup-button">备份工作台</button><input id="import-file" type="file" accept="application/json,.json" hidden></div></div>
+      <div class="local-notice">当前网页不会自动搜索院校或调用 AI。你可以自己录入材料，也可以复制核查指令交给联网 AI，再导入结果。录入和导入的数据保存在当前浏览器，请定期备份。</div>
+      <div class="desk">
+        <aside class="sidebar"><div class="sidebar-heading"><strong>目标项目 <span id="project-count">0</span></strong><button class="icon-button" data-action="new" aria-label="添加目标项目">＋</button></div><div id="project-list"></div><div class="sidebar-bottom"><p>从一个具体专业开始。</p><button class="text-button" data-action="demo">载入虚构演示</button></div></aside>
+        <div class="desk-main"><div class="tabs" role="tablist" aria-label="工作台视图"><button role="tab" id="tab-report" aria-controls="panel-report" aria-selected="true" data-tab="report">核查记录</button><button role="tab" id="tab-compare" aria-controls="panel-compare" aria-selected="false" tabindex="-1" data-tab="compare">双校对比</button><button role="tab" id="tab-skill" aria-controls="panel-skill" aria-selected="false" tabindex="-1" data-tab="skill">方法与 Skill</button></div>
+          <div id="panel-report" role="tabpanel" aria-labelledby="tab-report"></div>
+          <div id="panel-compare" role="tabpanel" aria-labelledby="tab-compare" hidden></div>
+          <div id="panel-skill" role="tabpanel" aria-labelledby="tab-skill" hidden>
+            <div class="panel-padding"><span class="tag">配套 AI Skill</span><h3>让 AI 按证据做核查</h3><p>在支持 Skill 的 AI 工具中安装 <code>kaoyan-school-check</code>，由它完成目标确认、官方资料检索、证据分类和带来源的报告。联网能力由你使用的 AI 工具提供。</p><div class="method-grid"><article><b>锁定目标</b><p>学校、学院、代码、学习方式、年份，缺一项就可能查到不同项目。</p></article><article><b>交叉核对</b><p>政策看适用范围，名单看统计口径，考生反馈保留为线索。</p></article><article><b>说明局限</b><p>缺失不等于有问题，低分不等于故意压分，抽签不等于匿名。</p></article></div><p><a href="./skills/kaoyan-school-check/SKILL.md" target="_blank" rel="noopener">查看 Skill 指令</a> · <a href="./docs/data-format.md" target="_blank" rel="noopener">查看导入格式</a> · <a href="https://github.com/liuye-collab/kaoyan-school-check/tree/main/skills/kaoyan-school-check" target="_blank" rel="noopener">GitHub 安装说明</a></p><h3>官方资料入口</h3><div id="source-list"></div><p class="quiet">入口和历史示例不自动成为某个目标项目的核查结论。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="how" class="how wrap"><div class="section-head"><div><div class="eyebrow">A BETTER WAY TO DECIDE</div><h2>让每一步选择，都有迹可循。</h2></div></div><div class="how-grid"><article><span class="step">01</span><h3>写下具体目标</h3><p>填写招生项目和年份，把“这学校怎么样”变成一个可以核查的问题。</p></article><article><span class="step">02</span><h3>带着问题找依据</h3><p>复制核查指令给联网 AI，或从官网收集材料，记录原文与适用范围。</p></article><article><span class="step">03</span><h3>比较以后再决定</h3><p>对比两个项目，补齐缺失信息，导出记录，保留你的判断过程。</p></article></div></section>
+  </main>
+  <footer class="wrap"><span>择校有据 · 让信息帮助选择</span><span>公开测试版 · 不提供录取保证 · <a href="https://github.com/liuye-collab/kaoyan-school-check/issues" target="_blank" rel="noopener">反馈与纠错</a></span></footer>
+  <dialog id="project-dialog" aria-labelledby="project-dialog-title"><form id="project-form"><div class="dialog-head"><h2 id="project-dialog-title">添加目标项目</h2><button type="button" class="icon-button" data-close="project-dialog" aria-label="关闭">×</button></div><p class="quiet">年份指入学年份；暂不确定专业代码可以留空。</p><input name="id" type="hidden"><div class="form-grid"><label>学校<input name="school" required maxlength="100" placeholder="例如：你的目标大学"></label><label>学院<input name="department" required maxlength="100" placeholder="填写具体学院"></label><label>专业名称<input name="program" required maxlength="100" placeholder="填写专业全称"></label><label>专业代码<input name="code" maxlength="6" pattern="[0-9]{6}" placeholder="6位数字，可留空" inputmode="numeric"></label><label>报考年份<input name="year" type="number" min="2000" max="2100" value="2027" required></label><label>学习方式<select name="study"><option value="full">全日制</option><option value="part">非全日制</option></select></label></div><label>最想核查的问题<textarea name="question" maxlength="2000" rows="3" placeholder="例如：一志愿和调剂是否分别排名？复试考官能否看到本科信息？"></textarea></label><p class="dialog-feedback" data-feedback role="status" hidden></p><div class="dialog-actions"><button type="button" class="secondary" data-close="project-dialog">取消</button><button class="primary" type="submit">保存目标</button></div></form></dialog>
+  <dialog id="evidence-dialog" aria-labelledby="evidence-dialog-title"><form id="evidence-form"><div class="dialog-head"><h2 id="evidence-dialog-title">添加核查材料</h2><button type="button" class="icon-button" data-close="evidence-dialog" aria-label="关闭">×</button></div><input name="id" type="hidden"><div class="form-grid"><label>核查维度<select name="category"><option value="scoring">专业课与成绩</option><option value="first">一志愿与调剂</option><option value="interview">复试规则</option><option value="eligibility">报考条件</option><option value="timeline">时间与后续选择</option></select></label><label>来源类型<select name="type"><option value="official">官方文件</option><option value="roster">公开名单统计</option><option value="feedback">考生反馈</option></select></label><label>材料适用年份<input name="year" type="number" min="2000" max="2100" required></label><label>材料适用范围<select name="scope"><option value="program">目标学院、专业及学习方式</option><option value="school">学校层面</option><option value="national">全国政策</option></select></label></div><label>材料名称<input name="title" required maxlength="200" placeholder="原文标题或具体统计主题"></label><label>来源链接<input name="url" type="url" required maxlength="2000" placeholder="https://...（请链接到具体原文）"></label><label>关键摘录 / 统计口径<textarea name="summary" required maxlength="4000" rows="4" placeholder="写明条款、适用条件、页码。名单统计请说明分母、推免、专项、一志愿/调剂及缺失范围。"></textarea></label><label>记录日期<input name="checkedAt" type="date" required></label><label class="checkbox"><input name="checked" type="checkbox">我已打开原文，并核对内容、年份与适用范围</label><p class="quiet">这是用户自核对标记，不是平台认证。不要录入姓名、考号等个人信息。</p><p class="dialog-feedback" data-feedback role="status" hidden></p><div class="dialog-actions"><button type="button" class="secondary" data-close="evidence-dialog">取消</button><button class="primary" type="submit">保存材料</button></div></form></dialog>
+  <dialog id="prompt-dialog" aria-labelledby="prompt-title"><div class="dialog-head"><h2 id="prompt-title">交给联网 AI 的核查指令</h2><button type="button" class="icon-button" data-close="prompt-dialog" aria-label="关闭">×</button></div><p>复制到支持联网的 AI 工具。生成结果仍需检查原文；没有联网能力时，只能整理已提供材料。</p><label>核查指令<textarea id="prompt-text" rows="12" readonly></textarea></label><p class="dialog-feedback" data-feedback role="status" hidden></p><div class="dialog-actions"><button class="secondary" data-close="prompt-dialog">关闭</button><button class="primary" id="copy-prompt">复制指令</button></div></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
