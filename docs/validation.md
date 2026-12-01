@@ -15,4 +15,4 @@
 
 - Skill 已做结构校验及规则审阅，未在独立 AI 会话中完成多院校检索的端到端验收，不宣称已验证准确率。
 - 未建立全国院校数据库；网页不含模型服务与自动抓取。
-- GitHub 上传及 Pages 发布结果需要在真实仓库与部署地址另行确认，本地测试不代表线上发布成功。
+- 已发布到公开仓库 liuye-collab/kaoyan-school-check，GitHub Pages 首次部署工作流成功。已在正式地址 https://liuye-collab.github.io/kaoyan-school-check/ 实际打开，并验证演示数据载入与双校对比；浏览器未记录错误。该线上验收不扩展为模型准确率验证。
