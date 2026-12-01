@@ -1,0 +1,5730 @@
+{
+  "version": 1,
+  "targetYear": 2027,
+  "asOf": "2026-12-02",
+  "scope": [
+    "0403*体育学学硕（含自主设置专业）",
+    "0452*体育专硕"
+  ],
+  "coverage": {
+    "nationalComplete": false,
+    "description": "这是可查来源支持的阶段性目录，尚未覆盖全国全量。已读条目也可能缺少其他方向或学习方式；未收录不等于不招生。",
+    "detail": "研招网当前目录页标注2027年。公开查询0403返回38个专业名称条目，本次读取首页10个；0452返回5个，本次读取5个。院校列表及方向列表也有公开分页限制，后续页要求登录；本次未绕过登录或验证码。另补充学校官网目录、简章与考试大纲。全国去重院校总数尚未确认，不提供虚假的覆盖率。报考条件、名额、复试及历史成绩尚未全面收集。"
+  },
+  "sources": [
+    {
+      "id": "yz-10003-040300-360594",
+      "title": "研招网2027硕士专业目录 · 清华大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=c87ec7cd56730cda4164e3dd6f4c938c",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10056-040300-360594",
+      "title": "研招网2027硕士专业目录 · 天津大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=f98ddd6f4da496c8f726c0c2988f61aa",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10065-040300-360594",
+      "title": "研招网2027硕士专业目录 · 天津师范大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=a37871278cc205892400d4c0948f0653",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10110-040300-360594",
+      "title": "研招网2027硕士专业目录 · 中北大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=a77d591f6721153eac976806f20a4e37",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10112-040300-360594",
+      "title": "研招网2027硕士专业目录 · 太原理工大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=aa355e9d05ce291918e2cd0abb972f2d",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10118-040300-360594",
+      "title": "研招网2027硕士专业目录 · 山西师范大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=99926a360193d4d63e4d5ea680664169",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10141-040300-360594",
+      "title": "研招网2027硕士专业目录 · 大连理工大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=08548852aef21d665bcd1030ec3424cc",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10145-040300-360594",
+      "title": "研招网2027硕士专业目录 · 东北大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=cf6d70ea6441ac9886c893e0b396a54a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10166-040300-360594",
+      "title": "研招网2027硕士专业目录 · 沈阳师范大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=232f61d58b375cf8d7b68b1866614a1f",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10203-040300-360594",
+      "title": "研招网2027硕士专业目录 · 吉林师范大学 · 040300体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040300&zymc=%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=07feb217a81ef2694ef6ab61bf97ac61",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10027-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 北京师范大学 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=71238254df7b65a7ef0b658bedbfe22d",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10029-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 首都体育学院 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=166cc7a97a234ce1903530516ab1240a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10043-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 北京体育大学 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=ca5d509e78fddda182e50293d7ab1299",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10071-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 天津体育学院 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=7d2501599eb7056e156b108cd8e34a95",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10094-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 河北师范大学 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=e9ebee5f85bc2d2e5288a795defbe2a3",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10108-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 山西大学 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=b371f18dcceeb2ab1eb6bf1e470815c9",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10135-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 内蒙古师范大学 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=9123387858074fb6a8315738b93b1f4a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10165-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 辽宁师范大学 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=7b6d5a4a853e2b53dcccd034d58f97da",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10176-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 沈阳体育学院 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=659449448cde451ac80cc8496752c911",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10193-040301-efddf7",
+      "title": "研招网2027硕士专业目录 · 吉林农业大学 · 040301体育人文社会学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040301&zymc=%E4%BD%93%E8%82%B2%E4%BA%BA%E6%96%87%E7%A4%BE%E4%BC%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=ad5260e75285cac6681919ab5f5396b7",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10027-040302-970009",
+      "title": "研招网2027硕士专业目录 · 北京师范大学 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=71238254df7b65a7ef0b658bedbfe22d",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10029-040302-970009",
+      "title": "研招网2027硕士专业目录 · 首都体育学院 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=166cc7a97a234ce1903530516ab1240a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10043-040302-970009",
+      "title": "研招网2027硕士专业目录 · 北京体育大学 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=ca5d509e78fddda182e50293d7ab1299",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10071-040302-970009",
+      "title": "研招网2027硕士专业目录 · 天津体育学院 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=7d2501599eb7056e156b108cd8e34a95",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10094-040302-970009",
+      "title": "研招网2027硕士专业目录 · 河北师范大学 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=e9ebee5f85bc2d2e5288a795defbe2a3",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10108-040302-970009",
+      "title": "研招网2027硕士专业目录 · 山西大学 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=b371f18dcceeb2ab1eb6bf1e470815c9",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10135-040302-970009",
+      "title": "研招网2027硕士专业目录 · 内蒙古师范大学 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=9123387858074fb6a8315738b93b1f4a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10165-040302-970009",
+      "title": "研招网2027硕士专业目录 · 辽宁师范大学 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=7b6d5a4a853e2b53dcccd034d58f97da",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10176-040302-970009",
+      "title": "研招网2027硕士专业目录 · 沈阳体育学院 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=659449448cde451ac80cc8496752c911",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10193-040302-970009",
+      "title": "研招网2027硕士专业目录 · 吉林农业大学 · 040302运动人体科学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040302&zymc=%E8%BF%90%E5%8A%A8%E4%BA%BA%E4%BD%93%E7%A7%91%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=ad5260e75285cac6681919ab5f5396b7",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10027-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 北京师范大学 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=71238254df7b65a7ef0b658bedbfe22d",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10029-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 首都体育学院 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=166cc7a97a234ce1903530516ab1240a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10043-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 北京体育大学 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=ca5d509e78fddda182e50293d7ab1299",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10071-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 天津体育学院 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=7d2501599eb7056e156b108cd8e34a95",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10094-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 河北师范大学 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=e9ebee5f85bc2d2e5288a795defbe2a3",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10108-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 山西大学 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=b371f18dcceeb2ab1eb6bf1e470815c9",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10135-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 内蒙古师范大学 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=9123387858074fb6a8315738b93b1f4a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10136-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 内蒙古民族大学 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=c5e7370913c86566ce72227bc0a0bc91",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10165-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 辽宁师范大学 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=7b6d5a4a853e2b53dcccd034d58f97da",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10176-040303-26f3cc",
+      "title": "研招网2027硕士专业目录 · 沈阳体育学院 · 040303体育教育训练学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040303&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E8%82%B2%E8%AE%AD%E7%BB%83%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=659449448cde451ac80cc8496752c911",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10027-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 北京师范大学 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=71238254df7b65a7ef0b658bedbfe22d",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10029-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 首都体育学院 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=166cc7a97a234ce1903530516ab1240a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10043-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 北京体育大学 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=ca5d509e78fddda182e50293d7ab1299",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10071-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 天津体育学院 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=7d2501599eb7056e156b108cd8e34a95",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10094-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 河北师范大学 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=e9ebee5f85bc2d2e5288a795defbe2a3",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10108-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 山西大学 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=b371f18dcceeb2ab1eb6bf1e470815c9",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10135-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 内蒙古师范大学 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=9123387858074fb6a8315738b93b1f4a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10165-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 辽宁师范大学 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=7b6d5a4a853e2b53dcccd034d58f97da",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10176-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 沈阳体育学院 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=659449448cde451ac80cc8496752c911",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10193-040304-6d8acd",
+      "title": "研招网2027硕士专业目录 · 吉林农业大学 · 040304民族传统体育学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=040304&zymc=%E6%B0%91%E6%97%8F%E4%BC%A0%E7%BB%9F%E4%BD%93%E8%82%B2%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=ad5260e75285cac6681919ab5f5396b7",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10233-0403Z1-b27d31",
+      "title": "研招网2027硕士专业目录 · 牡丹江师范学院 · 0403Z1冰雪运动学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=0403Z1&zymc=%E5%86%B0%E9%9B%AA%E8%BF%90%E5%8A%A8%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=40e400a6c7d307b862b6297575f811f5",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10208-0403Z1-ab4644",
+      "title": "研招网2027硕士专业目录 · 吉林体育学院 · 0403Z1体育产业管理",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=0403Z1&zymc=%E4%BD%93%E8%82%B2%E4%BA%A7%E4%B8%9A%E7%AE%A1%E7%90%86&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=cba9cf84578fbad92218ab14024c3874",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10653-0403Z1-9d7af7",
+      "title": "研招网2027硕士专业目录 · 成都体育学院 · 0403Z1体育产业学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=0403Z1&zymc=%E4%BD%93%E8%82%B2%E4%BA%A7%E4%B8%9A%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=6e2e0bad8e1c2476e2a25a153a73a634",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10457-0403Z1-3a5148",
+      "title": "研招网2027硕士专业目录 · 山东体育学院 · 0403Z1体育工程学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=0403Z1&zymc=%E4%BD%93%E8%82%B2%E5%B7%A5%E7%A8%8B%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=daf84e25af9bade44448f6d7ea5e2a87",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10522-0403Z1-3a5148",
+      "title": "研招网2027硕士专业目录 · 武汉体育学院 · 0403Z1体育工程学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=0403Z1&zymc=%E4%BD%93%E8%82%B2%E5%B7%A5%E7%A8%8B%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=72484c063f1423285c6b3a74812ff992",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10574-0403Z1-3a5148",
+      "title": "研招网2027硕士专业目录 · 华南师范大学 · 0403Z1体育工程学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=0403Z1&zymc=%E4%BD%93%E8%82%B2%E5%B7%A5%E7%A8%8B%E5%AD%A6&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=65abecd30d3202fc71c97865009b23d0",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10277-0403Z1-19cb44",
+      "title": "研招网2027硕士专业目录 · 上海体育大学 · 0403Z1体育管理",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=0403Z1&zymc=%E4%BD%93%E8%82%B2%E7%AE%A1%E7%90%86&xwlx=xs&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0403&yjxkmc=%E4%BD%93%E8%82%B2%E5%AD%A6&sign=f259426179f6594a63fff23990fc2dcc",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10001-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 北京大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=db2cf95de7d3a3834bb453d6de312762",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10003-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 清华大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=c87ec7cd56730cda4164e3dd6f4c938c",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10076-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 河北工程大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=e547285a6feb130479ac5bdea94d0f9f",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10110-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 中北大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=a77d591f6721153eac976806f20a4e37",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10141-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 大连理工大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=08548852aef21d665bcd1030ec3424cc",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10145-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 东北大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=cf6d70ea6441ac9886c893e0b396a54a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10167-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 渤海大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=5658bbea750785d40faf0b7a34dc6d5d",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10184-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 延边大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=7ec06bd0fa2ffbe56e20cc69a6807bed",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10203-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 吉林师范大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=07feb217a81ef2694ef6ab61bf97ac61",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10222-045200-82d0f5",
+      "title": "研招网2027硕士专业目录 · 佳木斯大学 · 045200体育",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045200&zymc=%E4%BD%93%E8%82%B2&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=24c3a4dfc543c31ce959d286d65f35f5",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10008-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 北京科技大学 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=748729f35c1a8ad2e35c8971394e0c94",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10027-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 北京师范大学 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=71238254df7b65a7ef0b658bedbfe22d",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10029-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 首都体育学院 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=166cc7a97a234ce1903530516ab1240a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10043-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 北京体育大学 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=ca5d509e78fddda182e50293d7ab1299",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10052-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 中央民族大学 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=c529fbbad0e12865d8e3ce0879d2e7d9",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10054-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 华北电力大学 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=4fcfac2788f79e81fe9faf281c73d95e",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10065-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 天津师范大学 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=a37871278cc205892400d4c0948f0653",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10071-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 天津体育学院 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=7d2501599eb7056e156b108cd8e34a95",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10094-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 河北师范大学 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=e9ebee5f85bc2d2e5288a795defbe2a3",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10108-045201-ce489f",
+      "title": "研招网2027硕士专业目录 · 山西大学 · 045201体育教学",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045201&zymc=%E4%BD%93%E8%82%B2%E6%95%99%E5%AD%A6&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=b371f18dcceeb2ab1eb6bf1e470815c9",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10008-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 北京科技大学 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=748729f35c1a8ad2e35c8971394e0c94",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10029-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 首都体育学院 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=166cc7a97a234ce1903530516ab1240a",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10043-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 北京体育大学 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=ca5d509e78fddda182e50293d7ab1299",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10052-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 中央民族大学 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=c529fbbad0e12865d8e3ce0879d2e7d9",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10054-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 华北电力大学 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=4fcfac2788f79e81fe9faf281c73d95e",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10065-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 天津师范大学 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=a37871278cc205892400d4c0948f0653",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10071-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 天津体育学院 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=7d2501599eb7056e156b108cd8e34a95",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10094-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 河北师范大学 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=e9ebee5f85bc2d2e5288a795defbe2a3",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10108-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 山西大学 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=b371f18dcceeb2ab1eb6bf1e470815c9",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10112-045202-a624ca",
+      "title": "研招网2027硕士专业目录 · 太原理工大学 · 045202运动训练",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045202&zymc=%E8%BF%90%E5%8A%A8%E8%AE%AD%E7%BB%83&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=aa355e9d05ce291918e2cd0abb972f2d",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10029-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 首都体育学院 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=166cc7a97a234ce1903530516ab1240a",
+      "year": 2027,
+      "readLevel": "index",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10043-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 北京体育大学 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=ca5d509e78fddda182e50293d7ab1299",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10071-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 天津体育学院 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=7d2501599eb7056e156b108cd8e34a95",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10118-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 山西师范大学 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=99926a360193d4d63e4d5ea680664169",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10120-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 山西大同大学 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=eb40a74300c8e293c687626f926b2bc9",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10169-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 鞍山师范学院 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=0e4bc528479a49b2f74390f1675d9eff",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10176-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 沈阳体育学院 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=659449448cde451ac80cc8496752c911",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10201-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 北华大学 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=33570333659e80d123fa522f5b90b6f7",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10205-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 长春师范大学 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=463be146fcea8bd1769c2e8973206bfb",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "yz-10208-045204-52f649",
+      "title": "研招网2027硕士专业目录 · 吉林体育学院 · 045204社会体育指导",
+      "url": "https://yz.chsi.com.cn/zsml/zydetail.do?zydm=045204&zymc=%E7%A4%BE%E4%BC%9A%E4%BD%93%E8%82%B2%E6%8C%87%E5%AF%BC&xwlx=zyxw&mldm=04&mlmc=%E6%95%99%E8%82%B2%E5%AD%A6&yjxkdm=0452&yjxkmc=%E4%BD%93%E8%82%B2&sign=cba9cf84578fbad92218ab14024c3874",
+      "year": 2027,
+      "readLevel": "index",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方页面公开查询读取；仅公开首屏条目，其他学院、方向、学习方式可能未展示。该链接进入专业开设院校列表，需按院校名称定位并展开。页面年份可能随下一招生季变化。"
+    },
+    {
+      "id": "sports-sdpei-2027",
+      "title": "山东体育学院2027年硕士研究生招生专业目录",
+      "url": "https://yjsxy.sdpei.edu.cn/2026/1014/c17a55053/page.htm",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读官网目录HTML全文。页面未列单独招生学院；不把发布部门研究生教育学院代填为招生学院。目录含推免/专项口径未逐项展开，未提取统考名额。"
+    },
+    {
+      "id": "sports-nsi-2027",
+      "title": "南京体育学院2027年攻读硕士学位研究生招生简章（含附件1专业目录）",
+      "url": "https://www.nsi.edu.cn/_upload/article/files/ae/4d/0d8f8c8c47ba94b5a1117fe745d0/95a91bd0-2837-45d5-ab88-5f78ec72ea00.pdf",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "官网发布页：https://www.nsi.edu.cn/yjs/6b/48/c3996a93000/page.htm 。已下载PDF并用PDFKit读取全文，附件1在PDF第13-15页；未列独立招生学院。排除045112学科教学（体育）。"
+    },
+    {
+      "id": "sports-xaipe-2027",
+      "title": "西安体育学院2027年硕士研究生招生章程",
+      "url": "https://www.xaipe.edu.cn/yjsb/info/1004/5351.htm",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读官网简章正文；专业目录附件要求验证码未读取。正文明确全校均为全日制，报考条件点名四项0452专业，故仅录入这些部分确认项，不声称目录完整。"
+    },
+    {
+      "id": "sports-cdsu-charter-2027",
+      "title": "成都体育学院2027年硕士研究生招生章程",
+      "url": "https://yjs.cdsu.edu.cn/__local/4/85/AB/887DB92A06CE829A9A6C7C42701_8EDA41FA_38FFC.pdf",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "官网发布页https://yjs.cdsu.edu.cn/info/1046/45166.htm 。已下载PDF并用PDFKit读取12页章程全文；专业目录为另一个需验证码的附件，本文件不足以确认逐项专业名称代码及科目，未生成专业记录。"
+    },
+    {
+      "id": "uni-tsinghua-2027",
+      "title": "清华大学2027年硕士招生专业目录（统招）—社会科学学院",
+      "url": "https://yzbm.tsinghua.edu.cn/publish/s02/s0203/detail/c0fb8664-255f-4d6f-bf40-a5893e3343ec?ksfs=&yxsdm=070",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "由清华研究生招生网2026-10-08公布的2027统招目录链接进入。"
+    },
+    {
+      "id": "uni-sjtu-2027",
+      "title": "上海交通大学2027年硕士研究生招生专业目录（校本部）",
+      "url": "https://yzb.sjtu.edu.cn/post/3772",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "2026-09-21发布；同院049901运动科学不属于本次0403/0452范围。"
+    },
+    {
+      "id": "uni-cqu-2027",
+      "title": "重庆大学体育学院2027年硕士招生专业目录",
+      "url": "https://yz.cqu.edu.cn/sszyml/2027/21.html",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": ""
+    },
+    {
+      "id": "uni-szu-2027",
+      "title": "深圳大学2027年硕士研究生招生专业目录",
+      "url": "https://yz.szu.edu.cn/info/1006/15196.htm",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "2026-09-10发布；各表标题分别明确全日制学术、全日制专业、非全日制专业。"
+    },
+    {
+      "id": "uni-neu-2027",
+      "title": "东北大学2027年硕士研究生招生专业目录",
+      "url": "https://yz.neu.edu.cn/2026/0930/c5933a480171/pagem.htm",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "2026-09-30发布，010体育部。"
+    },
+    {
+      "id": "uni-dlut-academic-2027",
+      "title": "大连理工大学2027年硕士招生目录—体育学",
+      "url": "https://yjszs.dlut.edu.cn/zsbm/zsml/sszsml/zsmlYjfx/2027/150/040300?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方目录页面公开搜索及链接规则访问，无需登录。"
+    },
+    {
+      "id": "uni-dlut-professional-2027",
+      "title": "大连理工大学2027年硕士招生目录—体育",
+      "url": "https://yjszs.dlut.edu.cn/zsbm/zsml/sszsml/zsmlYjfx/2027/150/045200?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "通过官方目录页面公开搜索及链接规则访问，无需登录。"
+    },
+    {
+      "id": "uni-tongji-2027",
+      "title": "同济大学2027年硕士招生专业目录—体育（全国统考）",
+      "url": "https://yzbm.tongji.edu.cn/zsml/sszsml/zsmlYjfx/2027/230/045200?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "同院040100教育学不属于本次0403/0452范围。"
+    },
+    {
+      "id": "uni-hhu-2027",
+      "title": "河海大学2027年硕士研究生招生章程及专业目录",
+      "url": "https://gs.hhu.edu.cn/_upload/article/files/53/21/e36a2e0d45578a1362b6fb27fbe0/cc567081-dcc3-42d1-bfda-d9dd35441002.pdf",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "PDF物理第66页（印刷页64）体育系目录，全文直接读取。"
+    },
+    {
+      "id": "uni-scut-2027",
+      "title": "华南理工大学2027年硕士研究生招生统考可用计划",
+      "url": "https://yz.scut.edu.cn/_upload/article/files/3e/8a/b77f81504aed9a0e4c99014a6f71/e89c2239-c5ac-463d-b3fb-94b95fa53492.pdf",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "PDF物理第2页明确体育学院045200全日制统考可用计划9；详细考试科目未读取。"
+    },
+    {
+      "id": "uni-cugb-2027",
+      "title": "中国地质大学（北京）2027年招收攻读硕士学位研究生招生简章及专业目录",
+      "url": "https://bm.cugb.edu.cn/yjsyzsb/upload/resources/file/2026/10/09/316413.pdf",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "PDF物理第61页314体育学院目录；本科/学位授权介绍不作招生目录使用。直接读取PDF，服务器证书链异常，浏览器访问可能受影响。"
+    },
+    {
+      "id": "uni-csu-syllabus-2027",
+      "title": "中南大学体育教研部2027年硕士招生自命题科目考试大纲",
+      "url": "https://sports.csu.edu.cn/info/2712/8559.htm",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "考试大纲明示适用045200体育硕士及全日制，不推断公共课科目。"
+    },
+    {
+      "id": "normal-bnu-2027",
+      "title": "北京师范大学2027年硕士研究生招生专业目录：体育与运动学院",
+      "url": "https://yz.bnu.edu.cn/content/zyml/2027/ssxx_yxsm-009.html",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-fjnu-2027",
+      "title": "福建师范大学2027年全日制硕士研究生拟招生专业目录",
+      "url": "https://yjsy.fjnu.edu.cn/d8/42/c17840a448578/page.htm",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-ahnu-2027",
+      "title": "安徽师范大学2027年硕士研究生招生专业目录",
+      "url": "https://yz.ahnu.edu.cn/info/1006/10276.htm",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-tjnu-2027",
+      "title": "天津师范大学2027年硕士研究生招生专业目录",
+      "url": "https://yjsy.tjnu.edu.cn/info/1096/4082.htm",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-jxnu-2027",
+      "title": "江西师范大学2027年硕士研究生招生专业目录（PDF第4—5页）",
+      "url": "https://yz.jxnu.edu.cn/_upload/article/files/d8/5a/ad9600fc4451bd33d24401c338d6/de93ca28-3e3d-4f39-a868-adf89aaeed06.pdf",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-htu-2027",
+      "title": "河南师范大学2027年硕士研究生招生专业目录（PDF第4—5页）",
+      "url": "https://www.htu.edu.cn/_upload/article/files/86/7c/5b1140354cf4b6eb202c11f0b9e4/08003b23-6af2-4cc9-9119-f86c08b3e215.pdf",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-shnu-040301",
+      "title": "上海师范大学2027年硕士研究生招生目录：体育人文社会学",
+      "url": "https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=117040301",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-shnu-040302",
+      "title": "上海师范大学2027年硕士研究生招生目录：运动人体科学",
+      "url": "https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=117040302",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-shnu-040303",
+      "title": "上海师范大学2027年硕士研究生招生目录：体育教育训练学",
+      "url": "https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=117040303",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-shnu-040304",
+      "title": "上海师范大学2027年硕士研究生招生目录：民族传统体育学",
+      "url": "https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=117040304",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-shnu-045201",
+      "title": "上海师范大学2027年硕士研究生招生目录：体育教学",
+      "url": "https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=117045201",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-shnu-045202",
+      "title": "上海师范大学2027年硕士研究生招生目录：运动训练",
+      "url": "https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=117045202",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-shnu-045204",
+      "title": "上海师范大学2027年硕士研究生招生目录：社会体育指导",
+      "url": "https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=117045204",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已读取官方目录中体育相关条目；未收集名单及历年成绩。"
+    },
+    {
+      "id": "normal-nenu-2027",
+      "title": "东北师范大学2027年全国统考硕士研究生招生专业目录：体育学院（冰雪学院）",
+      "url": "https://yz.nenu.edu.cn/ssmlZsmlGbGl/enterViewSsZsmlGbb?gbsjlx=1&nd=2027",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "来源由东北师范大学研究生院首页链接进入；已读取页面公开查询接口中体育学院（冰雪学院）的完整条目，六专业均全日制。入口页面需选择招生院部。"
+    },
+    {
+      "id": "normal-ecnu-040301",
+      "title": "华东师范大学2027年硕士研究生招生学科专业目录：体育人文社会学",
+      "url": "https://yjszs-ks.ecnu.edu.cn/zsml/sszsml/zsmlYjfx/2027/120/040301?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已从2027官方目录公开树形查询读取专业明细；普通方向明确同时接收统考与推免，未将仅推免的中法方向当作统考招生。"
+    },
+    {
+      "id": "normal-ecnu-040302",
+      "title": "华东师范大学2027年硕士研究生招生学科专业目录：运动人体科学",
+      "url": "https://yjszs-ks.ecnu.edu.cn/zsml/sszsml/zsmlYjfx/2027/120/040302?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已从2027官方目录公开树形查询读取专业明细；普通方向明确同时接收统考与推免，未将仅推免的中法方向当作统考招生。"
+    },
+    {
+      "id": "normal-ecnu-040303",
+      "title": "华东师范大学2027年硕士研究生招生学科专业目录：体育教育训练学",
+      "url": "https://yjszs-ks.ecnu.edu.cn/zsml/sszsml/zsmlYjfx/2027/120/040303?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已从2027官方目录公开树形查询读取专业明细；普通方向明确同时接收统考与推免，未将仅推免的中法方向当作统考招生。"
+    },
+    {
+      "id": "normal-ecnu-040304",
+      "title": "华东师范大学2027年硕士研究生招生学科专业目录：民族传统体育学",
+      "url": "https://yjszs-ks.ecnu.edu.cn/zsml/sszsml/zsmlYjfx/2027/120/040304?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已从2027官方目录公开树形查询读取专业明细；普通方向明确同时接收统考与推免，未将仅推免的中法方向当作统考招生。"
+    },
+    {
+      "id": "normal-ecnu-045201",
+      "title": "华东师范大学2027年硕士研究生招生学科专业目录：体育教学",
+      "url": "https://yjszs-ks.ecnu.edu.cn/zsml/sszsml/zsmlYjfx/2027/120/045201?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已从2027官方目录公开树形查询读取专业明细；普通方向明确同时接收统考与推免，未将仅推免的中法方向当作统考招生。"
+    },
+    {
+      "id": "normal-ecnu-045202",
+      "title": "华东师范大学2027年硕士研究生招生学科专业目录：运动训练",
+      "url": "https://yjszs-ks.ecnu.edu.cn/zsml/sszsml/zsmlYjfx/2027/120/045202?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已从2027官方目录公开树形查询读取专业明细；普通方向明确同时接收统考与推免，未将仅推免的中法方向当作统考招生。"
+    },
+    {
+      "id": "normal-ecnu-045204",
+      "title": "华东师范大学2027年硕士研究生招生学科专业目录：社会体育指导",
+      "url": "https://yjszs-ks.ecnu.edu.cn/zsml/sszsml/zsmlYjfx/2027/120/045204?ksfs=21",
+      "year": 2027,
+      "readLevel": "full",
+      "accessedAt": "2026-12-02",
+      "note": "已从2027官方目录公开树形查询读取专业明细；普通方向明确同时接收统考与推免，未将仅推免的中法方向当作统考招生。"
+    }
+  ],
+  "entries": [
+    {
+      "school": "北京大学",
+      "schoolCode": "10001",
+      "province": "北京",
+      "department": "体育教研部",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10001-045200-82d0f5"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。考试科目③体育综合包括体育概论、管理学基础、运动生理三部分。",
+      "level": "detail",
+      "id": "sports-db7d9dafeb8a9dca"
+    },
+    {
+      "school": "清华大学",
+      "schoolCode": "10003",
+      "province": "北京",
+      "department": "社会科学学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10003-040300-360594",
+        "uni-tsinghua-2027"
+      ],
+      "exams": [
+        "01 体育人文社会学：101思想政治理论；201英语（一）；634体育学专业基础综合",
+        "01 体育人文社会学：101思想政治理论；202俄语；634体育学专业基础综合",
+        "01 体育人文社会学：101思想政治理论；203日语；634体育学专业基础综合",
+        "01 体育人文社会学：101思想政治理论；241德语；634体育学专业基础综合",
+        "01 体育人文社会学：101思想政治理论；242法语；634体育学专业基础综合",
+        "02 运动人体科学：101思想政治理论；201英语（一）；634体育学专业基础综合",
+        "02 运动人体科学：101思想政治理论；202俄语；634体育学专业基础综合",
+        "02 运动人体科学：101思想政治理论；203日语；634体育学专业基础综合",
+        "02 运动人体科学：101思想政治理论；241德语；634体育学专业基础综合",
+        "02 运动人体科学：101思想政治理论；242法语；634体育学专业基础综合",
+        "03 体育教育训练学：101思想政治理论；201英语（一）；634体育学专业基础综合",
+        "03 体育教育训练学：101思想政治理论；202俄语；634体育学专业基础综合",
+        "03 体育教育训练学：101思想政治理论；203日语；634体育学专业基础综合",
+        "03 体育教育训练学：101思想政治理论；241德语；634体育学专业基础综合",
+        "03 体育教育训练学：101思想政治理论；242法语；634体育学专业基础综合",
+        "04 民族传统体育学：101思想政治理论；201英语（一）；634体育学专业基础综合",
+        "04 民族传统体育学：101思想政治理论；202俄语；634体育学专业基础综合",
+        "04 民族传统体育学：101思想政治理论；203日语；634体育学专业基础综合",
+        "04 民族传统体育学：101思想政治理论；241德语；634体育学专业基础综合",
+        "04 民族传统体育学：101思想政治理论；242法语；634体育学专业基础综合",
+        "101思想政治理论；201英语（一）或202俄语或203日语或241德语或242法语；634体育学专业基础综合"
+      ],
+      "directions": [
+        "体育人文社会学",
+        "运动人体科学",
+        "体育教育训练学",
+        "民族传统体育学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。招生人数后续可能调整，请关注清华研招网（http://yz.tsinghua.edu.cn）公布的招生专业目录\n方向包括体育人文社会学、运动人体科学、体育教育训练学、民族传统体育学。目录专业计划1人，计划可调整。",
+      "level": "detail",
+      "id": "sports-4f529616ad2e3807"
+    },
+    {
+      "school": "清华大学",
+      "schoolCode": "10003",
+      "province": "北京",
+      "department": "社会科学学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10003-045200-82d0f5",
+        "uni-tsinghua-2027"
+      ],
+      "exams": [
+        "01 体育管理：101思想政治理论；202俄语；346体育综合",
+        "01 体育管理：101思想政治理论；203日语；346体育综合",
+        "01 体育管理：101思想政治理论；204英语（二）；346体育综合",
+        "01 体育管理：101思想政治理论；241德语；346体育综合",
+        "01 体育管理：101思想政治理论；242法语；346体育综合",
+        "101思想政治理论；202俄语或203日语或204英语（二）或241德语或242法语；346体育综合"
+      ],
+      "directions": [
+        "体育管理"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。招生人数后续可能调整，请关注清华研招网（http://yz.tsinghua.edu.cn）公布的招生专业目录\n体育管理方向。目录专业计划5人，计划可调整。",
+      "level": "detail",
+      "id": "sports-70119f82df89950d"
+    },
+    {
+      "school": "北京科技大学",
+      "schoolCode": "10008",
+      "province": "北京",
+      "department": "体育学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10008-045201-ce489f"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-de01274b2f6914d4"
+    },
+    {
+      "school": "北京科技大学",
+      "schoolCode": "10008",
+      "province": "北京",
+      "department": "体育学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10008-045202-a624ca"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-8032eeef3a970708"
+    },
+    {
+      "school": "北京师范大学",
+      "schoolCode": "10027",
+      "province": "北京",
+      "department": "体育与运动学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10027-040301-efddf7",
+        "normal-bnu-2027"
+      ],
+      "exams": [
+        "01 学校体育学：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "02 体育运动心理学：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "03 体育社会学：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "04 体育经济管理：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、体育运动心理学、运动生理学）"
+      ],
+      "directions": [
+        "学校体育学",
+        "体育运动心理学",
+        "体育社会学",
+        "体育经济管理"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。\n目录计划含推免；体育教学分别设置北京及珠海培养方向，报考时须核对方向。体育教育训练学的退役大学生士兵方向仅接收推免，未作为统考方向收录。",
+      "level": "detail",
+      "id": "sports-46b28ea184a19636"
+    },
+    {
+      "school": "北京师范大学",
+      "schoolCode": "10027",
+      "province": "北京",
+      "department": "体育与运动学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10027-040302-970009",
+        "normal-bnu-2027"
+      ],
+      "exams": [
+        "01 运动生理与神经生物学：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "02 运动生物化学与代谢性疾病：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "03 运动与体质健康促进：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "04 运动医学与慢病管理：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "05 运动生物力学与虚拟仿真：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、体育运动心理学、运动生理学）"
+      ],
+      "directions": [
+        "运动生理与神经生物学",
+        "运动生物化学与代谢性疾病",
+        "运动与体质健康促进",
+        "运动医学与慢病管理",
+        "运动生物力学与虚拟仿真"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。\n目录计划含推免；体育教学分别设置北京及珠海培养方向，报考时须核对方向。体育教育训练学的退役大学生士兵方向仅接收推免，未作为统考方向收录。",
+      "level": "detail",
+      "id": "sports-3c23404d9f0d8637"
+    },
+    {
+      "school": "北京师范大学",
+      "schoolCode": "10027",
+      "province": "北京",
+      "department": "体育与运动学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10027-040303-26f3cc",
+        "normal-bnu-2027"
+      ],
+      "exams": [
+        "01 球类教学与训练：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "02 田径教学与训练：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "03 体操教学与训练：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "04 体能训练理论与实践：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "05 运动能力促进与运动表现提升：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、体育运动心理学、运动生理学）"
+      ],
+      "directions": [
+        "球类教学与训练",
+        "田径教学与训练",
+        "体操教学与训练",
+        "体能训练理论与实践",
+        "运动能力促进与运动表现提升"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。\n目录计划含推免；体育教学分别设置北京及珠海培养方向，报考时须核对方向。体育教育训练学的退役大学生士兵方向仅接收推免，未作为统考方向收录。",
+      "level": "detail",
+      "id": "sports-5a659ca9c69ad18e"
+    },
+    {
+      "school": "北京师范大学",
+      "schoolCode": "10027",
+      "province": "北京",
+      "department": "体育与运动学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10027-040304-6d8acd",
+        "normal-bnu-2027"
+      ],
+      "exams": [
+        "01 武术教育教学与训练：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "02 武术文化与思想：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "03 太极拳科学化：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "04 民族民间体育理论与方法：101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、",
+        "101思想政治理论；201英语（一）；707体育学基础综合（学校体育学、运动训练学、体育运动心理学、运动生理学）"
+      ],
+      "directions": [
+        "武术教育教学与训练",
+        "武术文化与思想",
+        "太极拳科学化",
+        "民族民间体育理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。\n目录计划含推免；体育教学分别设置北京及珠海培养方向，报考时须核对方向。体育教育训练学的退役大学生士兵方向仅接收推免，未作为统考方向收录。",
+      "level": "detail",
+      "id": "sports-836647bccb959647"
+    },
+    {
+      "school": "北京师范大学",
+      "schoolCode": "10027",
+      "province": "北京",
+      "department": "体育与运动学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10027-045201-ce489f",
+        "normal-bnu-2027"
+      ],
+      "exams": [
+        "01 不设方向：101思想政治理论；204英语（二）；346体育综合",
+        "02 不设方向（珠海）：101思想政治理论；204英语（二）；346体育综合",
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不设方向",
+        "不设方向（珠海）"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。本科非体育教育、运动训练等专业考生复试时均需进行专项运动技能考查。\n目录计划含推免；体育教学分别设置北京及珠海培养方向，报考时须核对方向。体育教育训练学的退役大学生士兵方向仅接收推免，未作为统考方向收录。",
+      "level": "detail",
+      "id": "sports-c9d3d701fba49a6d"
+    },
+    {
+      "school": "首都体育学院",
+      "schoolCode": "10029",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10029-040301-efddf7"
+      ],
+      "exams": [
+        "01 体育经济与产业：101思想政治理论；201英语（一）；621体育学专业基础",
+        "02 体育管理：101思想政治理论；201英语（一）；621体育学专业基础",
+        "03 体育赛事管理与营销：101思想政治理论；201英语（一）；621体育学专业基础",
+        "04 体育新闻与传播：101思想政治理论；201英语（一）；621体育学专业基础",
+        "05 体育社会学：101思想政治理论；201英语（一）；621体育学专业基础",
+        "06 休闲体育：101思想政治理论；201英语（一）；621体育学专业基础"
+      ],
+      "directions": [
+        "体育经济与产业",
+        "体育管理",
+        "体育赛事管理与营销",
+        "体育新闻与传播",
+        "体育社会学",
+        "休闲体育"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-b12b760f242ff47f"
+    },
+    {
+      "school": "首都体育学院",
+      "schoolCode": "10029",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10029-040302-970009"
+      ],
+      "exams": [
+        "01 运动促进健康的机制与应用：101思想政治理论；201英语（一）；622运动科学专业基础",
+        "02 运动营养与恢复的研究及应用：101思想政治理论；201英语（一）；622运动科学专业基础",
+        "03 运动形态机能研究与生物力学分析：101思想政治理论；201英语（一）；622运动科学专业基础"
+      ],
+      "directions": [
+        "运动促进健康的机制与应用",
+        "运动营养与恢复的研究及应用",
+        "运动形态机能研究与生物力学分析"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-1bffc086cb0ab070"
+    },
+    {
+      "school": "首都体育学院",
+      "schoolCode": "10029",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10029-040303-26f3cc"
+      ],
+      "exams": [
+        "01 学校体育学：101思想政治理论；201英语（一）；621体育学专业基础",
+        "02 运动训练原理与方法：101思想政治理论；201英语（一）；621体育学专业基础",
+        "03 身体运动功能训练理论与实践：101思想政治理论；201英语（一）；621体育学专业基础",
+        "04 运动项目教学训练研究：101思想政治理论；201英语（一）；621体育学专业基础"
+      ],
+      "directions": [
+        "学校体育学",
+        "运动训练原理与方法",
+        "身体运动功能训练理论与实践",
+        "运动项目教学训练研究"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-e321ccb47e73b55a"
+    },
+    {
+      "school": "首都体育学院",
+      "schoolCode": "10029",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10029-040304-6d8acd"
+      ],
+      "exams": [
+        "01 武术教育与国际化传播：101思想政治理论；201英语（一）；621体育学专业基础",
+        "02 民族传统体育科学化训练关键技术及其方法创新：101思想政治理论；201英语（一）；621体育学专业基础",
+        "03 武术养生与健康促进：101思想政治理论；201英语（一）；621体育学专业基础"
+      ],
+      "directions": [
+        "武术教育与国际化传播",
+        "民族传统体育科学化训练关键技术及其方法创新",
+        "武术养生与健康促进"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-474ccdb066c2a676"
+    },
+    {
+      "school": "首都体育学院",
+      "schoolCode": "10029",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10029-045201-ce489f"
+      ],
+      "exams": [
+        "01 体育教学：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "体育教学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-15e4074de34ec690"
+    },
+    {
+      "school": "首都体育学院",
+      "schoolCode": "10029",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10029-045202-a624ca"
+      ],
+      "exams": [
+        "01 运动训练：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "运动训练"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-b25c0478d298874a"
+    },
+    {
+      "school": "首都体育学院",
+      "schoolCode": "10029",
+      "province": "北京",
+      "department": "",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "unknown",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10029-045204-52f649"
+      ],
+      "exams": [],
+      "directions": [],
+      "notes": "公开目录院校入口可见，具体学院、学习方式及考试科目本次未读取。",
+      "level": "index",
+      "id": "sports-d78aa403c27945d0"
+    },
+    {
+      "school": "北京体育大学",
+      "schoolCode": "10043",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10043-040301-efddf7"
+      ],
+      "exams": [
+        "01 体育哲学与体育史研究：101思想政治理论；201英语（一）；611体育基本理论及体育管理学",
+        "02 体育社会学研究：101思想政治理论；201英语（一）；611体育基本理论及体育管理学",
+        "03 体育经济与产业研究：101思想政治理论；201英语（一）；611体育基本理论及体育管理学",
+        "04 体育旅游管理研究：101思想政治理论；201英语（一）；611体育基本理论及体育管理学"
+      ],
+      "directions": [
+        "体育哲学与体育史研究",
+        "体育社会学研究",
+        "体育经济与产业研究",
+        "体育旅游管理研究"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-9eadc772d9efc1a6"
+    },
+    {
+      "school": "北京体育大学",
+      "schoolCode": "10043",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10043-040302-970009"
+      ],
+      "exams": [
+        "05 运动生理学机制研究：101思想政治理论；201英语（一）；612运动生理学及运动解剖学",
+        "06 运动解剖原理与动作优化：101思想政治理论；201英语（一）；612运动生理学及运动解剖学",
+        "07 运动生化与营养研究：101思想政治理论；201英语（一）；612运动生理学及运动解剖学",
+        "08 运动表现与生物力学研究：101思想政治理论；201英语（一）；612运动生理学及运动解剖学",
+        "09 运动与体质健康研究：101思想政治理论；201英语（一）；612运动生理学及运动解剖学",
+        "10 兴奋剂检测新技术与方法研究：101思想政治理论；201英语（一）；612运动生理学及运动解剖学"
+      ],
+      "directions": [
+        "运动生理学机制研究",
+        "运动解剖原理与动作优化",
+        "运动生化与营养研究",
+        "运动表现与生物力学研究",
+        "运动与体质健康研究",
+        "兴奋剂检测新技术与方法研究"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-ab2c4021b862808e"
+    },
+    {
+      "school": "北京体育大学",
+      "schoolCode": "10043",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10043-040303-26f3cc"
+      ],
+      "exams": [
+        "11 运动训练原理与方法：101思想政治理论；201英语（一）；613运动生理学及运动训练学",
+        "12 运动表现分析原理与方法：101思想政治理论；201英语（一）；613运动生理学及运动训练学",
+        "13 运动项目教学训练研究：101思想政治理论；201英语（一）；613运动生理学及运动训练学",
+        "14 休闲体育研究：101思想政治理论；201英语（一）；613运动生理学及运动训练学",
+        "15 体能训练研究：101思想政治理论；201英语（一）；613运动生理学及运动训练学"
+      ],
+      "directions": [
+        "运动训练原理与方法",
+        "运动表现分析原理与方法",
+        "运动项目教学训练研究",
+        "休闲体育研究",
+        "体能训练研究"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-9e7fdb9f22500f2b"
+    },
+    {
+      "school": "北京体育大学",
+      "schoolCode": "10043",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10043-040304-6d8acd"
+      ],
+      "exams": [
+        "16 武术套路：101思想政治理论；201英语（一）；613运动生理学及运动训练学",
+        "17 武术散手：101思想政治理论；201英语（一）；613运动生理学及运动训练学",
+        "18 体育养生：101思想政治理论；201英语（一）；613运动生理学及运动训练学",
+        "19 民族民间体育：101思想政治理论；201英语（一）；613运动生理学及运动训练学"
+      ],
+      "directions": [
+        "武术套路",
+        "武术散手",
+        "体育养生",
+        "民族民间体育"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-897576a1cbca93c3"
+    },
+    {
+      "school": "北京体育大学",
+      "schoolCode": "10043",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10043-045201-ce489f"
+      ],
+      "exams": [
+        "46 篮球项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "47 足球项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "48 排球项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "49 重竞技项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "50 乒乓球项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "51 羽毛球项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "52 网球项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "53 艺术体操项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "54 田径项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "55 游泳项目教学方法与应用：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "篮球项目教学方法与应用",
+        "足球项目教学方法与应用",
+        "排球项目教学方法与应用",
+        "重竞技项目教学方法与应用",
+        "乒乓球项目教学方法与应用",
+        "羽毛球项目教学方法与应用",
+        "网球项目教学方法与应用",
+        "艺术体操项目教学方法与应用",
+        "田径项目教学方法与应用",
+        "游泳项目教学方法与应用"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-ff41d91cf820d1a1"
+    },
+    {
+      "school": "北京体育大学",
+      "schoolCode": "10043",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10043-045202-a624ca"
+      ],
+      "exams": [
+        "61 篮球项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "62 足球项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "63 排球项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "64 重竞技项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "65 乒乓球项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "66 羽毛球项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "67 网球项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "68 艺术体操项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "69 田径项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合",
+        "70 游泳项目训练方法与应用：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "篮球项目训练方法与应用",
+        "足球项目训练方法与应用",
+        "排球项目训练方法与应用",
+        "重竞技项目训练方法与应用",
+        "乒乓球项目训练方法与应用",
+        "羽毛球项目训练方法与应用",
+        "网球项目训练方法与应用",
+        "艺术体操项目训练方法与应用",
+        "田径项目训练方法与应用",
+        "游泳项目训练方法与应用"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-2af8ae2ce67e398f"
+    },
+    {
+      "school": "北京体育大学",
+      "schoolCode": "10043",
+      "province": "北京",
+      "department": "不区分院系所",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10043-045204-52f649"
+      ],
+      "exams": [
+        "80 休闲体育（社会体育）方法与应用：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "休闲体育（社会体育）方法与应用"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-017ce43a4d52ecb5"
+    },
+    {
+      "school": "中央民族大学",
+      "schoolCode": "10052",
+      "province": "北京",
+      "department": "体育学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10052-045201-ce489f"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-e7b200957540cb67"
+    },
+    {
+      "school": "中央民族大学",
+      "schoolCode": "10052",
+      "province": "北京",
+      "department": "体育学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10052-045202-a624ca"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-9ca46d9e4fa4ef8a"
+    },
+    {
+      "school": "华北电力大学",
+      "schoolCode": "10054",
+      "province": "北京",
+      "department": "体育教学部",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10054-045201-ce489f"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-99e8c3ea3f073107"
+    },
+    {
+      "school": "华北电力大学",
+      "schoolCode": "10054",
+      "province": "北京",
+      "department": "体育教学部",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10054-045202-a624ca"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-f1a9a89a1edebea7"
+    },
+    {
+      "school": "天津大学",
+      "schoolCode": "10056",
+      "province": "天津",
+      "department": "体育部",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10056-040300-360594"
+      ],
+      "exams": [
+        "01 体育教育训练学：101思想政治理论；201英语（一）；703体育学专业基础综合三"
+      ],
+      "directions": [
+        "体育教育训练学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。复试科目：体育综合",
+      "level": "detail",
+      "id": "sports-8fd00a4617d218d5"
+    },
+    {
+      "school": "天津师范大学",
+      "schoolCode": "10065",
+      "province": "天津",
+      "department": "体育科学学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10065-040300-360594",
+        "normal-tjnu-2027"
+      ],
+      "exams": [
+        "01 体育社会学：101思想政治理论；201英语（一）；346体育综合",
+        "02 体育政策学：101思想政治理论；201英语（一）；346体育综合",
+        "03 运动与锻炼心理学：101思想政治理论；201英语（一）；346体育综合",
+        "04 学校体育学：101思想政治理论；201英语（一）；346体育综合",
+        "05 运动竞赛学：101思想政治理论；201英语（一）；346体育综合",
+        "06 武术文化与教育：101思想政治理论；201英语（一）；346体育综合",
+        "101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "体育社会学",
+        "体育政策学",
+        "运动与锻炼心理学",
+        "学校体育学",
+        "运动竞赛学",
+        "武术文化与教育"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。\n目录所列计划含推免，实际招生计划可能调整。",
+      "level": "detail",
+      "id": "sports-b84760b4bc208328"
+    },
+    {
+      "school": "天津师范大学",
+      "schoolCode": "10065",
+      "province": "天津",
+      "department": "体育科学学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10065-045201-ce489f",
+        "normal-tjnu-2027"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合",
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。学制3年\n目录所列计划含推免，实际招生计划可能调整。",
+      "level": "detail",
+      "id": "sports-07388f996d4019c1"
+    },
+    {
+      "school": "天津师范大学",
+      "schoolCode": "10065",
+      "province": "天津",
+      "department": "体育科学学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10065-045202-a624ca",
+        "normal-tjnu-2027"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合",
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。学制3年\n目录所列计划含推免，实际招生计划可能调整。",
+      "level": "detail",
+      "id": "sports-75cb6f1b3c744ae6"
+    },
+    {
+      "school": "天津体育学院",
+      "schoolCode": "10071",
+      "province": "天津",
+      "department": "传媒与艺术学院（国际教育学院）",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10071-040301-efddf7"
+      ],
+      "exams": [
+        "01 体育口述史：101思想政治理论；201英语（一）；701体育学专业基础综合一"
+      ],
+      "directions": [
+        "体育口述史"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-8b0e4f2acc47a149"
+    },
+    {
+      "school": "天津体育学院",
+      "schoolCode": "10071",
+      "province": "天津",
+      "department": "社会体育学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10071-040301-efddf7"
+      ],
+      "exams": [
+        "01 全民健身政策：101思想政治理论；201英语（一）；701体育学专业基础综合一",
+        "02 体育社会学：101思想政治理论；201英语（一）；701体育学专业基础综合一",
+        "03 体育法学：101思想政治理论；201英语（一）；701体育学专业基础综合一",
+        "04 体育文化：101思想政治理论；201英语（一）；701体育学专业基础综合一",
+        "05 马克思主义体育理论研究：101思想政治理论；201英语（一）；701体育学专业基础综合一",
+        "06 休闲体育与健康促进：101思想政治理论；201英语（一）；701体育学专业基础综合一"
+      ],
+      "directions": [
+        "全民健身政策",
+        "体育社会学",
+        "体育法学",
+        "体育文化",
+        "马克思主义体育理论研究",
+        "休闲体育与健康促进"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-a8c52b5cfe5dcacf"
+    },
+    {
+      "school": "天津体育学院",
+      "schoolCode": "10071",
+      "province": "天津",
+      "department": "运动健康学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10071-040302-970009"
+      ],
+      "exams": [
+        "01 运动生理学：101思想政治理论；201英语（一）；702体育学专业基础综合二",
+        "02 体适能与健康促进：101思想政治理论；201英语（一）；702体育学专业基础综合二",
+        "03 训练生理生化调控：101思想政治理论；201英语（一）；702体育学专业基础综合二",
+        "04 运动生物力学：101思想政治理论；201英语（一）；702体育学专业基础综合二"
+      ],
+      "directions": [
+        "运动生理学",
+        "体适能与健康促进",
+        "训练生理生化调控",
+        "运动生物力学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-59eda667f620914a"
+    },
+    {
+      "school": "天津体育学院",
+      "schoolCode": "10071",
+      "province": "天津",
+      "department": "体育教育学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10071-040303-26f3cc"
+      ],
+      "exams": [
+        "01 学校体育：101思想政治理论；201英语（一）；703体育学专业基础综合三",
+        "02 体能训练：101思想政治理论；201英语（一）；703体育学专业基础综合三",
+        "03 专项教学训练理论与实践（田径、体操、游泳、乒乓球）：101思想政治理论；201英语（一）；703体育学专业基础综合三"
+      ],
+      "directions": [
+        "学校体育",
+        "体能训练",
+        "专项教学训练理论与实践（田径、体操、游泳、乒乓球）"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-952587c0150b80ef"
+    },
+    {
+      "school": "天津体育学院",
+      "schoolCode": "10071",
+      "province": "天津",
+      "department": "运动训练学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10071-040303-26f3cc"
+      ],
+      "exams": [
+        "01 专项教学训练理论与实践（球类项目：足、篮、排、羽、网、藤、毽、棒、垒、高尔夫；柔道、摔跤、跆拳道）：101思想政治理论；201英语（一）；703体育学专业基础综合三",
+        "02 运动训练科学化调控：101思想政治理论；201英语（一）；703体育学专业基础综合三"
+      ],
+      "directions": [
+        "专项教学训练理论与实践（球类项目：足、篮、排、羽、网、藤、毽、棒、垒、高尔夫；柔道、摔跤、跆拳道）",
+        "运动训练科学化调控"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-0fdbc19b6f65c9fe"
+    },
+    {
+      "school": "天津体育学院",
+      "schoolCode": "10071",
+      "province": "天津",
+      "department": "武术与民族传统体育学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10071-040304-6d8acd"
+      ],
+      "exams": [
+        "01 武术理论与方法：101思想政治理论；201英语（一）；703体育学专业基础综合三",
+        "02 养生理论与方法：101思想政治理论；201英语（一）；703体育学专业基础综合三"
+      ],
+      "directions": [
+        "武术理论与方法",
+        "养生理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-b74089d6f4cb223b"
+    },
+    {
+      "school": "天津体育学院",
+      "schoolCode": "10071",
+      "province": "天津",
+      "department": "体育教育学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10071-045201-ce489f"
+      ],
+      "exams": [
+        "01 不区分研究方向：101思想政治理论；204英语（二）；346体育综合",
+        "02 联合培养（河北体育学院）：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向",
+        "联合培养（河北体育学院）"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-4fcad4a5d0b099eb"
+    },
+    {
+      "school": "天津体育学院",
+      "schoolCode": "10071",
+      "province": "天津",
+      "department": "运动训练学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10071-045202-a624ca"
+      ],
+      "exams": [
+        "01 不区分研究方向：101思想政治理论；204英语（二）；346体育综合",
+        "02 联合培养（河北体育学院）：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向",
+        "联合培养（河北体育学院）"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-7dc3176e6f175464"
+    },
+    {
+      "school": "天津体育学院",
+      "schoolCode": "10071",
+      "province": "天津",
+      "department": "社会体育学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10071-045204-52f649"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-ceadb8108bfbe265"
+    },
+    {
+      "school": "河北工程大学",
+      "schoolCode": "10076",
+      "province": "河北",
+      "department": "体育与健康工程学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10076-045200-82d0f5"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-b6a34e105cb6d3ae"
+    },
+    {
+      "school": "河北师范大学",
+      "schoolCode": "10094",
+      "province": "河北",
+      "department": "体育学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10094-040301-efddf7"
+      ],
+      "exams": [
+        "01 体育法学：101思想政治理论；201英语（一）；346体育综合",
+        "01 体育法学：101思想政治理论；203日语；346体育综合",
+        "02 体育历史与文化：101思想政治理论；201英语（一）；346体育综合",
+        "02 体育历史与文化：101思想政治理论；203日语；346体育综合",
+        "03 体育经济与管理：101思想政治理论；201英语（一）；346体育综合",
+        "03 体育经济与管理：101思想政治理论；203日语；346体育综合"
+      ],
+      "directions": [
+        "体育法学",
+        "体育历史与文化",
+        "体育经济与管理"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-202143cd54aad1c0"
+    },
+    {
+      "school": "河北师范大学",
+      "schoolCode": "10094",
+      "province": "河北",
+      "department": "体育学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10094-040302-970009"
+      ],
+      "exams": [
+        "01 竞技能力表现的生物学基础及调控：101思想政治理论；201英语（一）；346体育综合",
+        "02 运动生物力学与足踝康复：101思想政治理论；201英语（一）；346体育综合",
+        "03 运动健康促进的能量代谢机制：101思想政治理论；201英语（一）；346体育综合",
+        "04 运动健康促进的神经科学机制：101思想政治理论；201英语（一）；346体育综合",
+        "05 运动训练的生理生化监控：101思想政治理论；201英语（一）；346体育综合",
+        "06 运动与认知心理：101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "竞技能力表现的生物学基础及调控",
+        "运动生物力学与足踝康复",
+        "运动健康促进的能量代谢机制",
+        "运动健康促进的神经科学机制",
+        "运动训练的生理生化监控",
+        "运动与认知心理"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-6f3da6cffa60e6f1"
+    },
+    {
+      "school": "河北师范大学",
+      "schoolCode": "10094",
+      "province": "河北",
+      "department": "体育学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10094-040303-26f3cc"
+      ],
+      "exams": [
+        "01 田径教学训练理论与方法：101思想政治理论；201英语（一）；346体育综合",
+        "01 田径教学训练理论与方法：101思想政治理论；203日语；346体育综合",
+        "02 球类教学训练理论与方法（乒乓球、网球）：101思想政治理论；201英语（一）；346体育综合",
+        "02 球类教学训练理论与方法（乒乓球、网球）：101思想政治理论；203日语；346体育综合",
+        "03 体能训练与科学监控：101思想政治理论；201英语（一）；346体育综合",
+        "03 体能训练与科学监控：101思想政治理论；203日语；346体育综合",
+        "04 体操类教学训练理论与方法：101思想政治理论；201英语（一）；346体育综合",
+        "04 体操类教学训练理论与方法：101思想政治理论；203日语；346体育综合",
+        "05 动作控制与学习：101思想政治理论；201英语（一）；346体育综合",
+        "05 动作控制与学习：101思想政治理论；203日语；346体育综合",
+        "06 运动训练与健康促进：101思想政治理论；201英语（一）；346体育综合",
+        "06 运动训练与健康促进：101思想政治理论；203日语；346体育综合",
+        "07 体育与健康课程教学理论与实践：101思想政治理论；201英语（一）；346体育综合",
+        "07 体育与健康课程教学理论与实践：101思想政治理论；203日语；346体育综合",
+        "08 体育人工智能：101思想政治理论；201英语（一）；346体育综合",
+        "08 体育人工智能：101思想政治理论；203日语；346体育综合"
+      ],
+      "directions": [
+        "田径教学训练理论与方法",
+        "球类教学训练理论与方法（乒乓球、网球）",
+        "体能训练与科学监控",
+        "体操类教学训练理论与方法",
+        "动作控制与学习",
+        "运动训练与健康促进",
+        "体育与健康课程教学理论与实践",
+        "体育人工智能"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-c8afdbb068beeb7d"
+    },
+    {
+      "school": "河北师范大学",
+      "schoolCode": "10094",
+      "province": "河北",
+      "department": "体育学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10094-040304-6d8acd"
+      ],
+      "exams": [
+        "01 武术教育与中国传统文化传承传播：101思想政治理论；201英语（一）；346体育综合",
+        "02 武术（套路、散打）教学训练理论与方法：101思想政治理论；201英语（一）；346体育综合",
+        "03 气功与中国传统体育养生：101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "武术教育与中国传统文化传承传播",
+        "武术（套路、散打）教学训练理论与方法",
+        "气功与中国传统体育养生"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-00eea9b03fe6492f"
+    },
+    {
+      "school": "河北师范大学",
+      "schoolCode": "10094",
+      "province": "河北",
+      "department": "体育学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10094-045201-ce489f"
+      ],
+      "exams": [
+        "01 体育教学：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "体育教学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-450b616bbe520ebe"
+    },
+    {
+      "school": "河北师范大学",
+      "schoolCode": "10094",
+      "province": "河北",
+      "department": "体育学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10094-045202-a624ca"
+      ],
+      "exams": [
+        "01 运动训练：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "运动训练"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-f5f682942a38e2ff"
+    },
+    {
+      "school": "山西大学",
+      "schoolCode": "10108",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10108-040301-efddf7"
+      ],
+      "exams": [
+        "01 体育心理学：101思想政治理论；201英语（一）；346体育综合",
+        "02 学校体育学：101思想政治理论；201英语（一）；346体育综合",
+        "03 体育文化与管理：101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "体育心理学",
+        "学校体育学",
+        "体育文化与管理"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。不招收同等学力考生。推免生人数以最后确认录取人数为准。",
+      "level": "detail",
+      "id": "sports-e3f1dab3c590d852"
+    },
+    {
+      "school": "山西大学",
+      "schoolCode": "10108",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10108-040302-970009"
+      ],
+      "exams": [
+        "01 运动与健康促进：101思想政治理论；201英语（一）；346体育综合",
+        "02 机体运动的生理生化机制与运动营养：101思想政治理论；201英语（一）；346体育综合",
+        "03 环境健康与运动促进：101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "运动与健康促进",
+        "机体运动的生理生化机制与运动营养",
+        "环境健康与运动促进"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。不招收同等学力考生。推免生人数以最后确认录取人数为准。",
+      "level": "detail",
+      "id": "sports-cf9ae251dbb0c4ef"
+    },
+    {
+      "school": "山西大学",
+      "schoolCode": "10108",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10108-040303-26f3cc"
+      ],
+      "exams": [
+        "01 田径教学训练理论与方法：101思想政治理论；201英语（一）；346体育综合",
+        "02 体操与艺术体操教学训练理论与方法：101思想政治理论；201英语（一）；346体育综合",
+        "03 球类教学训练理论与方法：101思想政治理论；201英语（一）；346体育综合",
+        "04 游泳教学训练理论与方法：101思想政治理论；201英语（一）；346体育综合",
+        "05 户外运动教学训练理论与方法：101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "田径教学训练理论与方法",
+        "体操与艺术体操教学训练理论与方法",
+        "球类教学训练理论与方法",
+        "游泳教学训练理论与方法",
+        "户外运动教学训练理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。不招收同等学力考生。推免生人数以最后确认录取人数为准。",
+      "level": "detail",
+      "id": "sports-5746f0911e7509a2"
+    },
+    {
+      "school": "山西大学",
+      "schoolCode": "10108",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10108-040304-6d8acd"
+      ],
+      "exams": [
+        "01 武术理论与方法：101思想政治理论；201英语（一）；346体育综合",
+        "02 民族传统体育理论与方法：101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "武术理论与方法",
+        "民族传统体育理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。不招收同等学力考生。推免生人数以最后确认录取人数为准。",
+      "level": "detail",
+      "id": "sports-30e8b5f2e23ea431"
+    },
+    {
+      "school": "山西大学",
+      "schoolCode": "10108",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10108-045201-ce489f"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。不招收同等学力考生。推免生人数以最后确认录取人数为准。跨专业报考考生（前置本科专业为非体育学类的考生，即本科毕业专业代码前四位不是0402的）须在报名期间提供国家二级及以上运动员等级证明（体育舞蹈、舞蹈项目须提供本人比赛经历或获奖证明）。",
+      "level": "detail",
+      "id": "sports-a0e59b98a6bf74b3"
+    },
+    {
+      "school": "山西大学",
+      "schoolCode": "10108",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10108-045202-a624ca"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。不招收同等学力考生。推免生人数以最后确认录取人数为准。跨专业报考考生（前置本科专业为非体育学类的考生，即本科毕业专业代码前四位不是0402的）须在报名期间提供国家二级及以上运动员等级证明（体育舞蹈、舞蹈项目须提供本人比赛经历或获奖证明）。",
+      "level": "detail",
+      "id": "sports-3b557f95b6f0159d"
+    },
+    {
+      "school": "中北大学",
+      "schoolCode": "10110",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10110-040300-360594"
+      ],
+      "exams": [
+        "01 体育人文社会学：101思想政治理论；201英语（一）；346体育综合",
+        "02 运动人体科学：101思想政治理论；201英语（一）；346体育综合",
+        "03 体育教育训练学：101思想政治理论；201英语（一）；346体育综合",
+        "04 民族传统体育学：101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "体育人文社会学",
+        "运动人体科学",
+        "体育教育训练学",
+        "民族传统体育学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。只接收本科毕业及以上学历考生报考。03、04方向复试科目加试专项技能测试。",
+      "level": "detail",
+      "id": "sports-c16aee7c438ea977"
+    },
+    {
+      "school": "中北大学",
+      "schoolCode": "10110",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10110-045200-82d0f5"
+      ],
+      "exams": [
+        "01 体育教学：101思想政治理论；204英语（二）；346体育综合",
+        "02 运动训练：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "体育教学",
+        "运动训练"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。只接收本科毕业及以上学历考生报考。复试科目加试专项技能测试。录取环节，综合成绩相同的情况下本科专业为体育类的考生优先。",
+      "level": "detail",
+      "id": "sports-ccd248f4ddae60d2"
+    },
+    {
+      "school": "中北大学",
+      "schoolCode": "10110",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "part",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10110-045200-82d0f5"
+      ],
+      "exams": [
+        "01 体育教学：101思想政治理论；204英语（二）；346体育综合",
+        "02 运动训练：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "体育教学",
+        "运动训练"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。只接收本科毕业及以上学历考生报考。",
+      "level": "detail",
+      "id": "sports-32fe823e6bc9e70d"
+    },
+    {
+      "school": "太原理工大学",
+      "schoolCode": "10112",
+      "province": "山西",
+      "department": "体育与健康工程学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10112-040300-360594"
+      ],
+      "exams": [
+        "01 体育人文社会学：101思想政治理论；201英语（一）；610专业综合基础",
+        "02 民族传统体育学：101思想政治理论；201英语（一）；610专业综合基础",
+        "03 体育教育训练学：101思想政治理论；201英语（一）；610专业综合基础",
+        "04 运动人体科学：101思想政治理论；201英语（一）；610专业综合基础",
+        "05 体育智能工程：101思想政治理论；201英语（一）；610专业综合基础"
+      ],
+      "directions": [
+        "体育人文社会学",
+        "民族传统体育学",
+        "体育教育训练学",
+        "运动人体科学",
+        "体育智能工程"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-ade1782640d117ec"
+    },
+    {
+      "school": "太原理工大学",
+      "schoolCode": "10112",
+      "province": "山西",
+      "department": "体育与健康工程学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10112-045202-a624ca"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。招收体育教育、运动训练和武术与民族传统体育专业，或具有国家二级运动员（含）以上运动技术等级称号。",
+      "level": "detail",
+      "id": "sports-a659649cb2960b88"
+    },
+    {
+      "school": "山西师范大学",
+      "schoolCode": "10118",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10118-040300-360594"
+      ],
+      "exams": [
+        "01 体育人文社会学：101思想政治理论；201英语（一）；621体育专业综合考试",
+        "02 运动人体科学：101思想政治理论；201英语（一）；621体育专业综合考试",
+        "03 体育教育训练学：101思想政治理论；201英语（一）；621体育专业综合考试",
+        "04 民族传统体育学：101思想政治理论；201英语（一）；621体育专业综合考试"
+      ],
+      "directions": [
+        "体育人文社会学",
+        "运动人体科学",
+        "体育教育训练学",
+        "民族传统体育学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-78be4227b9fd3c64"
+    },
+    {
+      "school": "山西师范大学",
+      "schoolCode": "10118",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10118-045204-52f649"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-d1615557f792e74a"
+    },
+    {
+      "school": "山西大同大学",
+      "schoolCode": "10120",
+      "province": "山西",
+      "department": "体育学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10120-045204-52f649"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-5442313c9cb11f39"
+    },
+    {
+      "school": "内蒙古师范大学",
+      "schoolCode": "10135",
+      "province": "内蒙",
+      "department": "体育学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10135-040301-efddf7"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；722运动生理学、运动训练学、学校体育学",
+        "00 不区分研究方向：101思想政治理论；202俄语；722运动生理学、运动训练学、学校体育学",
+        "00 不区分研究方向：101思想政治理论；203日语；722运动生理学、运动训练学、学校体育学"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。详见我校2027年硕士研究生招生简章及招生专业目录",
+      "level": "detail",
+      "id": "sports-21bddf1806a14028"
+    },
+    {
+      "school": "内蒙古师范大学",
+      "schoolCode": "10135",
+      "province": "内蒙",
+      "department": "体育学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10135-040302-970009"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；722运动生理学、运动训练学、学校体育学",
+        "00 不区分研究方向：101思想政治理论；202俄语；722运动生理学、运动训练学、学校体育学",
+        "00 不区分研究方向：101思想政治理论；203日语；722运动生理学、运动训练学、学校体育学"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。详见我校2027年硕士研究生招生简章及招生专业目录",
+      "level": "detail",
+      "id": "sports-9a9ef55da7707f66"
+    },
+    {
+      "school": "内蒙古师范大学",
+      "schoolCode": "10135",
+      "province": "内蒙",
+      "department": "体育学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10135-040303-26f3cc"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；722运动生理学、运动训练学、学校体育学",
+        "00 不区分研究方向：101思想政治理论；202俄语；722运动生理学、运动训练学、学校体育学",
+        "00 不区分研究方向：101思想政治理论；203日语；722运动生理学、运动训练学、学校体育学"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。详见我校2027年硕士研究生招生简章及招生专业目录",
+      "level": "detail",
+      "id": "sports-7658b96905b2f889"
+    },
+    {
+      "school": "内蒙古师范大学",
+      "schoolCode": "10135",
+      "province": "内蒙",
+      "department": "体育学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10135-040304-6d8acd"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；722运动生理学、运动训练学、学校体育学",
+        "00 不区分研究方向：101思想政治理论；202俄语；722运动生理学、运动训练学、学校体育学",
+        "00 不区分研究方向：101思想政治理论；203日语；722运动生理学、运动训练学、学校体育学"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。详见我校2027年硕士研究生招生简章及招生专业目录",
+      "level": "detail",
+      "id": "sports-839b7cac16d62ece"
+    },
+    {
+      "school": "内蒙古民族大学",
+      "schoolCode": "10136",
+      "province": "内蒙",
+      "department": "体育学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10136-040303-26f3cc"
+      ],
+      "exams": [
+        "01 体育教育训练理论与方法：101思想政治理论；201英语（一）；703体育学专业基础",
+        "01 体育教育训练理论与方法：101思想政治理论；202俄语；703体育学专业基础",
+        "01 体育教育训练理论与方法：101思想政治理论；203日语；703体育学专业基础",
+        "02 体育教育训练改革与发展：101思想政治理论；201英语（一）；703体育学专业基础",
+        "02 体育教育训练改革与发展：101思想政治理论；202俄语；703体育学专业基础",
+        "02 体育教育训练改革与发展：101思想政治理论；203日语；703体育学专业基础"
+      ],
+      "directions": [
+        "体育教育训练理论与方法",
+        "体育教育训练改革与发展"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。1、本科专业为“体育学类”专业；\n2、本科为所在高校“高水平”运动员或具有国家二级及以上运动员等级的非体育专业考生。",
+      "level": "detail",
+      "id": "sports-d12c5d80fc1b66f0"
+    },
+    {
+      "school": "大连理工大学",
+      "schoolCode": "10141",
+      "province": "辽宁",
+      "department": "（主校区）体育与健康学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10141-040300-360594",
+        "uni-dlut-academic-2027"
+      ],
+      "exams": [
+        "01 体育人文社会学：101思想政治理论；201英语（一）；346体育综合",
+        "02 运动人体科学：101思想政治理论；201英语（一）；346体育综合",
+        "101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "体育人文社会学",
+        "运动人体科学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。各专业统考计划将根据国家最终下达招生计划数、实际接收推免生数、统考考生报考数等调整。各专业划线及排序录取方式请至https://yjszs.dlut.edu.cn/zsbm/zsml/sszsml/index/2027查询。\n方向：体育人文社会学、运动人体科学；两个方向分别划线、分别排序录取。",
+      "level": "detail",
+      "id": "sports-0097a0274fbc8788"
+    },
+    {
+      "school": "大连理工大学",
+      "schoolCode": "10141",
+      "province": "辽宁",
+      "department": "（主校区）体育与健康学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10141-045200-82d0f5",
+        "uni-dlut-professional-2027"
+      ],
+      "exams": [
+        "01 运动训练：101思想政治理论；204英语（二）；346体育综合",
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "运动训练"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。各专业统考计划将根据国家最终下达招生计划数、实际接收推免生数、统考考生报考数等调整。各专业划线及排序录取方式请至https://yjszs.dlut.edu.cn/zsbm/zsml/sszsml/index/2027查询。\n运动训练方向。",
+      "level": "detail",
+      "id": "sports-fcf90b50d21b9aef"
+    },
+    {
+      "school": "东北大学",
+      "schoolCode": "10145",
+      "province": "辽宁",
+      "department": "体育部",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10145-040300-360594",
+        "uni-neu-2027"
+      ],
+      "exams": [
+        "01 体育人文社会学：101思想政治理论；201英语（一）；346体育综合",
+        "02 体育教育训练学：101思想政治理论；201英语（一）；346体育综合",
+        "03 民族传统体育学：101思想政治理论；201英语（一）；346体育综合",
+        "04 运动人体科学：101思想政治理论；201英语（一）；346体育综合",
+        "101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "directions": [
+        "体育人文社会学",
+        "体育教育训练学",
+        "民族传统体育学",
+        "运动人体科学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。我校2027年硕士分专业招生计划预计将于10月中旬后在东北大学研究生招生信息网发布【目前公布人数为不含拟招收推免硕士生人数的拟考试招生人数，仅供参考】，最终招生人数以教育部下达我校2027年招生计划为准。分专业复试录取规则详见我校2027年复试参考信息。\n方向：体育人文社会学、体育教育训练学、民族传统体育学、运动人体科学。",
+      "level": "detail",
+      "id": "sports-9334596b5b99ab59"
+    },
+    {
+      "school": "东北大学",
+      "schoolCode": "10145",
+      "province": "辽宁",
+      "department": "体育部",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10145-045200-82d0f5",
+        "uni-neu-2027"
+      ],
+      "exams": [
+        "01 体育教学：101思想政治理论；204英语（二）；346体育综合",
+        "02 社会体育指导：101思想政治理论；204英语（二）；346体育综合",
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "体育教学",
+        "社会体育指导"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。我校2027年硕士分专业招生计划预计将于10月中旬后在东北大学研究生招生信息网发布【目前公布人数为不含拟招收推免硕士生人数的拟考试招生人数，仅供参考】，最终招生人数以教育部下达我校2027年招生计划为准。分专业复试录取规则详见我校2027年复试参考信息。\n方向：体育教学、社会体育指导。非全日制报考条件另见学校章程。",
+      "level": "detail",
+      "id": "sports-d90712d2138f7d0e"
+    },
+    {
+      "school": "东北大学",
+      "schoolCode": "10145",
+      "province": "辽宁",
+      "department": "体育部",
+      "code": "045200",
+      "program": "体育",
+      "study": "part",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10145-045200-82d0f5",
+        "uni-neu-2027"
+      ],
+      "exams": [
+        "01 体育教学：101思想政治理论；204英语（二）；346体育综合",
+        "02 社会体育指导：101思想政治理论；204英语（二）；346体育综合",
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "体育教学",
+        "社会体育指导"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。我校2027年硕士分专业招生计划预计将于10月中旬后在东北大学研究生招生信息网发布【目前公布人数为不含拟招收推免硕士生人数的拟考试招生人数，仅供参考】，最终招生人数以教育部下达我校2027年招生计划为准。分专业复试录取规则详见我校2027年复试参考信息。\n方向：体育教学、社会体育指导。非全日制报考条件另见学校章程。",
+      "level": "detail",
+      "id": "sports-a5267d136883dcfa"
+    },
+    {
+      "school": "辽宁师范大学",
+      "schoolCode": "10165",
+      "province": "辽宁",
+      "department": "体育学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10165-040301-efddf7"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；717体育学专业基础",
+        "00 不区分研究方向：101思想政治理论；202俄语；717体育学专业基础",
+        "00 不区分研究方向：101思想政治理论；203日语；717体育学专业基础"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-d394c7fe7a56ffd8"
+    },
+    {
+      "school": "辽宁师范大学",
+      "schoolCode": "10165",
+      "province": "辽宁",
+      "department": "体育学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10165-040302-970009"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；717体育学专业基础",
+        "00 不区分研究方向：101思想政治理论；202俄语；717体育学专业基础",
+        "00 不区分研究方向：101思想政治理论；203日语；717体育学专业基础"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-3f0e129693061002"
+    },
+    {
+      "school": "辽宁师范大学",
+      "schoolCode": "10165",
+      "province": "辽宁",
+      "department": "体育学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10165-040303-26f3cc"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；717体育学专业基础",
+        "00 不区分研究方向：101思想政治理论；202俄语；717体育学专业基础",
+        "00 不区分研究方向：101思想政治理论；203日语；717体育学专业基础"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-69560ccef3ed22f0"
+    },
+    {
+      "school": "辽宁师范大学",
+      "schoolCode": "10165",
+      "province": "辽宁",
+      "department": "体育学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10165-040304-6d8acd"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；717体育学专业基础",
+        "00 不区分研究方向：101思想政治理论；202俄语；717体育学专业基础",
+        "00 不区分研究方向：101思想政治理论；203日语；717体育学专业基础"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-fedea5e520cbe491"
+    },
+    {
+      "school": "沈阳师范大学",
+      "schoolCode": "10166",
+      "province": "辽宁",
+      "department": "体育科学学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10166-040300-360594"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；346体育综合",
+        "00 不区分研究方向：101思想政治理论；202俄语；346体育综合",
+        "00 不区分研究方向：101思想政治理论；203日语；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-4e5ed70acfc4a729"
+    },
+    {
+      "school": "渤海大学",
+      "schoolCode": "10167",
+      "province": "辽宁",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10167-045200-82d0f5"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；203日语；346体育综合",
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-6425b939d48bad3a"
+    },
+    {
+      "school": "渤海大学",
+      "schoolCode": "10167",
+      "province": "辽宁",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "part",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10167-045200-82d0f5"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；203日语；346体育综合",
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-4ed6ad7cfdebcc16"
+    },
+    {
+      "school": "鞍山师范学院",
+      "schoolCode": "10169",
+      "province": "辽宁",
+      "department": "体育科学学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10169-045204-52f649"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；202俄语；346体育综合",
+        "00 不区分研究方向：101思想政治理论；203日语；346体育综合",
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-b184b62389baa05e"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "社会体育学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040301-efddf7"
+      ],
+      "exams": [
+        "01 体育社会学方向：101思想政治理论；201英语（一）；611体育人文社会学专业基础综合"
+      ],
+      "directions": [
+        "体育社会学方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-af8a352c4af41676"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "管理与新闻传播学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040301-efddf7"
+      ],
+      "exams": [
+        "01 体育新闻传播学方向：101思想政治理论；201英语（一）；611体育人文社会学专业基础综合"
+      ],
+      "directions": [
+        "体育新闻传播学方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-6963dd3b1b4e58b3"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "运动健康学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040302-970009"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；613运动人体科学专业基础综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-5cebef0faea84268"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "体育教育学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040303-26f3cc"
+      ],
+      "exams": [
+        "01 田径运动理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合",
+        "02 学校体育理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合"
+      ],
+      "directions": [
+        "田径运动理论与方法",
+        "学校体育理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-c1593e6fdea783f6"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "冰雪运动学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040303-26f3cc"
+      ],
+      "exams": [
+        "01 冰雪运动理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合"
+      ],
+      "directions": [
+        "冰雪运动理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-2b234ae1afa4d28b"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "武术与舞蹈学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040303-26f3cc"
+      ],
+      "exams": [
+        "01 健美操/体育舞蹈理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合"
+      ],
+      "directions": [
+        "健美操/体育舞蹈理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-9a1bb231efde3a01"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "社会体育学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040303-26f3cc"
+      ],
+      "exams": [
+        "01 户外（山地户外、定向、攀岩、拓展）运动理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合"
+      ],
+      "directions": [
+        "户外（山地户外、定向、攀岩、拓展）运动理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-d554cb6cc47b13a6"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "足球运动学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040303-26f3cc"
+      ],
+      "exams": [
+        "01 足球运动理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合"
+      ],
+      "directions": [
+        "足球运动理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-e978a457cebef1d8"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "运动健康学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040303-26f3cc"
+      ],
+      "exams": [
+        "01 运动心理理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合"
+      ],
+      "directions": [
+        "运动心理理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-c953e01919695ecd"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "运动训练学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040303-26f3cc"
+      ],
+      "exams": [
+        "01 篮球（手球）运动理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合",
+        "02 排球（板球）运动理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合",
+        "03 网球/乒乓球/羽毛球运动理论与方法：101思想政治理论；201英语（一）；614体育教育训练学专业基础综合"
+      ],
+      "directions": [
+        "篮球（手球）运动理论与方法",
+        "排球（板球）运动理论与方法",
+        "网球/乒乓球/羽毛球运动理论与方法"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-743926c90547a87d"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "武术与舞蹈学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-040304-6d8acd"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；617民族传统体育学专业基础综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-248da0dc45d0aaa5"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "不区分院系所",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-045204-52f649"
+      ],
+      "exams": [
+        "00 不区分研究方向（限士兵计划）：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向（限士兵计划）"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-46d18ea377c8c509"
+    },
+    {
+      "school": "沈阳体育学院",
+      "schoolCode": "10176",
+      "province": "辽宁",
+      "department": "社会体育学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10176-045204-52f649"
+      ],
+      "exams": [
+        "01 户外（山地户外、定向、攀岩、拓展）/高尔夫运动指导理论与实践：101思想政治理论；204英语（二）；346体育综合",
+        "02 健身训练指导理论与实践：101思想政治理论；204英语（二）；346体育综合",
+        "03 大众体育赛事活动策划与管理：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "户外（山地户外、定向、攀岩、拓展）/高尔夫运动指导理论与实践",
+        "健身训练指导理论与实践",
+        "大众体育赛事活动策划与管理"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-49a5c4a53ce9e004"
+    },
+    {
+      "school": "延边大学",
+      "schoolCode": "10184",
+      "province": "吉林",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10184-045200-82d0f5"
+      ],
+      "exams": [
+        "01 体育教学：101思想政治理论；203日语；346体育综合",
+        "01 体育教学：101思想政治理论；204英语（二）；346体育综合",
+        "02 运动训练：101思想政治理论；203日语；346体育综合",
+        "02 运动训练：101思想政治理论；204英语（二）；346体育综合",
+        "03 社会体育指导：101思想政治理论；203日语；346体育综合",
+        "03 社会体育指导：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "体育教学",
+        "运动训练",
+        "社会体育指导"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。本科毕业专业为非体育学类（0402）的考生报考需达到国家二级及以上运动员等级；\n同等学力、跨学科考生需加试",
+      "level": "detail",
+      "id": "sports-bafd41fb1fab8051"
+    },
+    {
+      "school": "吉林农业大学",
+      "schoolCode": "10193",
+      "province": "吉林",
+      "department": "国际足球教育学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10193-040301-efddf7"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；707体育学基础综合",
+        "00 不区分研究方向：101思想政治理论；203日语；707体育学基础综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-b2eaf6b2c0633b6e"
+    },
+    {
+      "school": "吉林农业大学",
+      "schoolCode": "10193",
+      "province": "吉林",
+      "department": "国际足球教育学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10193-040302-970009"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；707体育学基础综合",
+        "00 不区分研究方向：101思想政治理论；203日语；707体育学基础综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-6521cb091b512998"
+    },
+    {
+      "school": "吉林农业大学",
+      "schoolCode": "10193",
+      "province": "吉林",
+      "department": "国际足球教育学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10193-040304-6d8acd"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；707体育学基础综合",
+        "00 不区分研究方向：101思想政治理论；203日语；707体育学基础综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-63a1ac975a85168c"
+    },
+    {
+      "school": "北华大学",
+      "schoolCode": "10201",
+      "province": "吉林",
+      "department": "体育学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10201-045204-52f649"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；202俄语；346体育综合",
+        "00 不区分研究方向：101思想政治理论；203日语；346体育综合",
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。跨专业和同等学力考生需进行加试。",
+      "level": "detail",
+      "id": "sports-8aacf8495fb3f555"
+    },
+    {
+      "school": "吉林师范大学",
+      "schoolCode": "10203",
+      "province": "吉林",
+      "department": "体育学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10203-040300-360594"
+      ],
+      "exams": [
+        "01 体育人文社会学：101思想政治理论；201英语（一）；346体育综合",
+        "01 体育人文社会学：101思想政治理论；203日语；346体育综合",
+        "02 体育教育训练学：101思想政治理论；201英语（一）；346体育综合",
+        "02 体育教育训练学：101思想政治理论；203日语；346体育综合",
+        "03 运动人体科学：101思想政治理论；201英语（一）；346体育综合",
+        "03 运动人体科学：101思想政治理论；203日语；346体育综合",
+        "04 民族传统体育学：101思想政治理论；201英语（一）；346体育综合",
+        "04 民族传统体育学：101思想政治理论；203日语；346体育综合"
+      ],
+      "directions": [
+        "体育人文社会学",
+        "体育教育训练学",
+        "运动人体科学",
+        "民族传统体育学"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。01、02、04方向只招收教育学门类下的体育学类（0402）专业考生，或非体育学类考生但具有国家二级及以上运动员等级证明者。不招收同等学力考生。\n仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。03方向招收运动人体科学（040205）、运动康复（040207T）、体育康养(040216T)和医学门类(1001、1002、 1004 、 1005 、 1006 、 1010、1011）专业考生。不招收同等学力考生。\n仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。01、02、04方向只招收教育学门类下的体育学类（0402）专业考生，或非体育学类考生但具有国家二级及以上运动员等级证明者。不招收同等学力考生。",
+      "level": "detail",
+      "id": "sports-63da456543b3a1d3"
+    },
+    {
+      "school": "吉林师范大学",
+      "schoolCode": "10203",
+      "province": "吉林",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10203-045200-82d0f5"
+      ],
+      "exams": [
+        "01 体育教学：101思想政治理论；203日语；346体育综合",
+        "01 体育教学：101思想政治理论；204英语（二）；346体育综合",
+        "02 运动训练：101思想政治理论；203日语；346体育综合",
+        "02 运动训练：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "体育教学",
+        "运动训练"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。只招收教育学门类下的体育学类（0402）专业考生，或非体育学类但具有国家二级及以上运动员等级证明者。\n不招收同等学力考生。",
+      "level": "detail",
+      "id": "sports-c39db5294051c51e"
+    },
+    {
+      "school": "长春师范大学",
+      "schoolCode": "10205",
+      "province": "吉林",
+      "department": "体育与健康学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10205-045204-52f649"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；202俄语；346体育综合",
+        "00 不区分研究方向：101思想政治理论；203日语；346体育综合",
+        "00 不区分研究方向：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-8d5e03c23e948b02"
+    },
+    {
+      "school": "吉林体育学院",
+      "schoolCode": "10208",
+      "province": "吉林",
+      "department": "休闲与社会体育学院",
+      "code": "0403Z1",
+      "program": "体育产业管理",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10208-0403Z1-ab4644"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；611体育学基础综合1"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-0fc160c148c0ee1f"
+    },
+    {
+      "school": "吉林体育学院",
+      "schoolCode": "10208",
+      "province": "吉林",
+      "department": "",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "unknown",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10208-045204-52f649"
+      ],
+      "exams": [],
+      "directions": [],
+      "notes": "公开目录院校入口可见，具体学院、学习方式及考试科目本次未读取。",
+      "level": "index",
+      "id": "sports-0ce366fd90ab17e5"
+    },
+    {
+      "school": "佳木斯大学",
+      "schoolCode": "10222",
+      "province": "黑龙江",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10222-045200-82d0f5"
+      ],
+      "exams": [
+        "01 体育教学：101思想政治理论；202俄语；346体育综合",
+        "01 体育教学：101思想政治理论；203日语；346体育综合",
+        "01 体育教学：101思想政治理论；204英语（二）；346体育综合",
+        "02 运动训练：101思想政治理论；202俄语；346体育综合",
+        "02 运动训练：101思想政治理论；203日语；346体育综合",
+        "02 运动训练：101思想政治理论；204英语（二）；346体育综合",
+        "03 社会体育指导：101思想政治理论；202俄语；346体育综合",
+        "03 社会体育指导：101思想政治理论；203日语；346体育综合",
+        "03 社会体育指导：101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "directions": [
+        "体育教学",
+        "运动训练",
+        "社会体育指导"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-a11febfd38bf7bab"
+    },
+    {
+      "school": "牡丹江师范学院",
+      "schoolCode": "10233",
+      "province": "黑龙江",
+      "department": "体育与健康科学学院",
+      "code": "0403Z1",
+      "program": "冰雪运动学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10233-0403Z1-b27d31"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；616体育学专业基础综合",
+        "00 不区分研究方向：101思想政治理论；202俄语；616体育学专业基础综合",
+        "00 不区分研究方向：101思想政治理论；203日语；616体育学专业基础综合"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-894e2f51cefe2697"
+    },
+    {
+      "school": "上海体育大学",
+      "schoolCode": "10277",
+      "province": "上海",
+      "department": "经济管理学院",
+      "code": "0403Z1",
+      "program": "体育管理",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10277-0403Z1-19cb44"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；632体育学专业基础综合（社会）"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-78ddde2dd5895963"
+    },
+    {
+      "school": "山东体育学院",
+      "schoolCode": "10457",
+      "province": "山东",
+      "department": "研究生教育学院",
+      "code": "0403Z1",
+      "program": "体育工程学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10457-0403Z1-3a5148",
+        "sports-sdpei-2027"
+      ],
+      "exams": [
+        "00 不区分研究方向：101思想政治理论；201英语（一）；705专业基础综合（五）",
+        "101政治；201英语一；705专业基础综合（五）：体育概论、体育工程学专业基础"
+      ],
+      "directions": [
+        "不区分研究方向"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。\n官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "level": "detail",
+      "id": "sports-fd346d04e3067548"
+    },
+    {
+      "school": "武汉体育学院",
+      "schoolCode": "10522",
+      "province": "湖北",
+      "department": "智能体育工程学院",
+      "code": "0403Z1",
+      "program": "体育工程学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10522-0403Z1-3a5148"
+      ],
+      "exams": [
+        "01 体育流体力学：101思想政治理论；201英语（一）；641体育工程专业基础",
+        "02 智能运动设施设备研发与服务：101思想政治理论；201英语（一）；641体育工程专业基础",
+        "03 运动功效测试评价：101思想政治理论；201英语（一）；641体育工程专业基础",
+        "04 体育大数据：101思想政治理论；201英语（一）；641体育工程专业基础",
+        "05 数字体育：101思想政治理论；201英语（一）；641体育工程专业基础"
+      ],
+      "directions": [
+        "体育流体力学",
+        "智能运动设施设备研发与服务",
+        "运动功效测试评价",
+        "体育大数据",
+        "数字体育"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。",
+      "level": "detail",
+      "id": "sports-2e10dae97bf24b4d"
+    },
+    {
+      "school": "华南师范大学",
+      "schoolCode": "10574",
+      "province": "广东",
+      "department": "体育科学学院",
+      "code": "0403Z1",
+      "program": "体育工程学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10574-0403Z1-3a5148"
+      ],
+      "exams": [
+        "01 运动科学智能化：101思想政治理论；201英语（一）；706体育概论与运动生理学"
+      ],
+      "directions": [
+        "运动科学智能化"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。本专业拟招8名，拟接收推免生4名。",
+      "level": "detail",
+      "id": "sports-6c8557e1f0520ec5"
+    },
+    {
+      "school": "成都体育学院",
+      "schoolCode": "10653",
+      "province": "四川",
+      "department": "经济管理学院",
+      "code": "0403Z1",
+      "program": "体育产业学",
+      "study": "full",
+      "year": 2027,
+      "sourceIds": [
+        "yz-10653-0403Z1-9d7af7"
+      ],
+      "exams": [
+        "01 体育产业规划与政策：101思想政治理论；201英语（一）；615体育人文基础综合",
+        "01 体育产业规划与政策：101思想政治理论；202俄语；615体育人文基础综合",
+        "01 体育产业规划与政策：101思想政治理论；203日语；615体育人文基础综合",
+        "02 大型体育场馆运营：101思想政治理论；201英语（一）；615体育人文基础综合",
+        "02 大型体育场馆运营：101思想政治理论；202俄语；615体育人文基础综合",
+        "02 大型体育场馆运营：101思想政治理论；203日语；615体育人文基础综合",
+        "03 体育投融资：101思想政治理论；201英语（一）；615体育人文基础综合",
+        "03 体育投融资：101思想政治理论；202俄语；615体育人文基础综合",
+        "03 体育投融资：101思想政治理论；203日语；615体育人文基础综合",
+        "04 体育市场开发与营销：101思想政治理论；201英语（一）；615体育人文基础综合",
+        "04 体育市场开发与营销：101思想政治理论；202俄语；615体育人文基础综合",
+        "04 体育市场开发与营销：101思想政治理论；203日语；615体育人文基础综合"
+      ],
+      "directions": [
+        "体育产业规划与政策",
+        "大型体育场馆运营",
+        "体育投融资",
+        "体育市场开发与营销"
+      ],
+      "notes": "仅录入研招网公开首屏的统考条目；不代表该校所有方向、学院和学习方式。不同方向或专项的科目及要求可能不同，必须展开原文核对。可招收少干、退役大学士兵计划。",
+      "level": "detail",
+      "id": "sports-c50c5a960aba62ea"
+    },
+    {
+      "school": "上海交通大学",
+      "province": "上海",
+      "department": "体育系",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "notes": "不区分研究方向。院系总计划包含推免，不能直接当统考名额。",
+      "sourceIds": [
+        "uni-sjtu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-143851057c02887f"
+    },
+    {
+      "school": "上海师范大学",
+      "province": "上海",
+      "department": "体育学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）或202俄语或203日语；678体育学基础综合"
+      ],
+      "notes": "具体前置专业和运动经历要求请核对该专业目录备注。",
+      "sourceIds": [
+        "normal-shnu-040301"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-74ba52c7b635517d"
+    },
+    {
+      "school": "上海师范大学",
+      "province": "上海",
+      "department": "体育学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）或202俄语或203日语；678体育学基础综合"
+      ],
+      "notes": "具体前置专业和运动经历要求请核对该专业目录备注。",
+      "sourceIds": [
+        "normal-shnu-040302"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-72805641e5fefd8b"
+    },
+    {
+      "school": "上海师范大学",
+      "province": "上海",
+      "department": "体育学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）或202俄语或203日语；678体育学基础综合"
+      ],
+      "notes": "具体前置专业和运动经历要求请核对该专业目录备注。",
+      "sourceIds": [
+        "normal-shnu-040303"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-8d05c106727006cc"
+    },
+    {
+      "school": "上海师范大学",
+      "province": "上海",
+      "department": "体育学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）或202俄语或203日语；678体育学基础综合"
+      ],
+      "notes": "具体前置专业和运动经历要求请核对该专业目录备注。",
+      "sourceIds": [
+        "normal-shnu-040304"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-695e27f101a046ec"
+    },
+    {
+      "school": "上海师范大学",
+      "province": "上海",
+      "department": "体育学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；202俄语或203日语或204英语（二）；346体育综合"
+      ],
+      "notes": "体育教学、社会体育指导含沪赣合作方向，具体培养地点及各方向要求需核对原文。",
+      "sourceIds": [
+        "normal-shnu-045201"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-25150ffc01ce858b"
+    },
+    {
+      "school": "上海师范大学",
+      "province": "上海",
+      "department": "体育学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；202俄语或203日语或204英语（二）；346体育综合"
+      ],
+      "notes": "具体前置专业和运动经历要求请核对该专业目录备注。",
+      "sourceIds": [
+        "normal-shnu-045202"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-da3e8d078dc399f4"
+    },
+    {
+      "school": "上海师范大学",
+      "province": "上海",
+      "department": "体育学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；202俄语或203日语或204英语（二）；346体育综合"
+      ],
+      "notes": "体育教学、社会体育指导含沪赣合作方向，具体培养地点及各方向要求需核对原文。",
+      "sourceIds": [
+        "normal-shnu-045204"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-fda9dd6a734469c9"
+    },
+    {
+      "school": "东北师范大学",
+      "province": "吉林",
+      "department": "体育学院（冰雪学院）",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "①101思想政治理论；②201英语（一）或202俄语或203日语；③346体育综合"
+      ],
+      "notes": "346体育综合包含学校体育学、运动生理学、运动心理学各100分。不招同等学力考生。目录注明不限制前置专业，允许跨学科且无需跨学科加试。",
+      "sourceIds": [
+        "normal-nenu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-1ac4b890f4691ca7"
+    },
+    {
+      "school": "东北师范大学",
+      "province": "吉林",
+      "department": "体育学院（冰雪学院）",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "①101思想政治理论；②201英语（一）或202俄语或203日语；③346体育综合"
+      ],
+      "notes": "346体育综合包含学校体育学、运动生理学、运动心理学各100分。不招同等学力考生。目录注明不限制前置专业，允许跨学科且无需跨学科加试。",
+      "sourceIds": [
+        "normal-nenu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-d7bfac1c0bb7295e"
+    },
+    {
+      "school": "东北师范大学",
+      "province": "吉林",
+      "department": "体育学院（冰雪学院）",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "①101思想政治理论；②201英语（一）或202俄语或203日语；③346体育综合"
+      ],
+      "notes": "346体育综合包含学校体育学、运动生理学、运动心理学各100分。不招同等学力考生。目录限制前置专业，另列高水平运动员、部分二级以上运动员及专业体育院校舞蹈类考生适用条件，须逐项核对原文。",
+      "sourceIds": [
+        "normal-nenu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-2d88cf01b006b2de"
+    },
+    {
+      "school": "东北师范大学",
+      "province": "吉林",
+      "department": "体育学院（冰雪学院）",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "①101思想政治理论；②201英语（一）或202俄语或203日语；③346体育综合"
+      ],
+      "notes": "346体育综合包含学校体育学、运动生理学、运动心理学各100分。不招同等学力考生。目录限制前置专业，另列高水平运动员、部分二级以上运动员及专业体育院校舞蹈类考生适用条件，须逐项核对原文。",
+      "sourceIds": [
+        "normal-nenu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-bb96667129f7c95b"
+    },
+    {
+      "school": "东北师范大学",
+      "province": "吉林",
+      "department": "体育学院（冰雪学院）",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "①101思想政治理论；②201英语（一）或202俄语或203日语；③346体育综合"
+      ],
+      "notes": "346体育综合包含学校体育学、运动生理学、运动心理学各100分。不招同等学力考生。目录限制前置专业，另列高水平运动员、部分二级以上运动员及专业体育院校舞蹈类考生适用条件，须逐项核对原文。",
+      "sourceIds": [
+        "normal-nenu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-961cf3afe819fe1e"
+    },
+    {
+      "school": "东北师范大学",
+      "province": "吉林",
+      "department": "体育学院（冰雪学院）",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "①101思想政治理论；②201英语（一）或202俄语或203日语；③346体育综合"
+      ],
+      "notes": "346体育综合包含学校体育学、运动生理学、运动心理学各100分。不招同等学力考生。目录限制前置专业，另列高水平运动员、部分二级以上运动员及专业体育院校舞蹈类考生适用条件，须逐项核对原文。",
+      "sourceIds": [
+        "normal-nenu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-28e71a84f0cb740d"
+    },
+    {
+      "school": "中南大学",
+      "province": "湖南",
+      "department": "体育教研部",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "346体育综合（学校体育学、运动训练学、运动生理学）"
+      ],
+      "notes": "这条以2027官方考试大纲为依据，初试公共课及统考招生名额尚需核对招生目录。",
+      "sourceIds": [
+        "uni-csu-syllabus-2027"
+      ],
+      "level": "lead",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-38f3e25e5b9e918b"
+    },
+    {
+      "school": "中国地质大学（北京）",
+      "province": "北京",
+      "department": "体育学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）；622体育综合（自命题）"
+      ],
+      "notes": "方向：体育教育理论与实践（户外运动方向）、体育社会学（户外运动方向）。拟招总数7（含拟接收推免2），不是统考7。",
+      "sourceIds": [
+        "uni-cugb-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-6c6577976d0ec1dc"
+    },
+    {
+      "school": "中国地质大学（北京）",
+      "province": "北京",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "notes": "方向：体育教学、运动训练。目录全日制10、非全日制14；拟接收推免数另列，最终统考名额需后续核对。",
+      "sourceIds": [
+        "uni-cugb-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-aaf1b0ec08c69cc2"
+    },
+    {
+      "school": "中国地质大学（北京）",
+      "province": "北京",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "notes": "方向：体育教学、运动训练。目录全日制10、非全日制14；拟接收推免数另列，最终统考名额需后续核对。",
+      "sourceIds": [
+        "uni-cugb-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-e8f7cd87f6f11a27"
+    },
+    {
+      "school": "华东师范大学",
+      "province": "上海",
+      "department": "体育与健康学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）；346体育综合（运动训练学、学校体育学、运动生理学、体育心理学）"
+      ],
+      "notes": "普通方向招收统考，全日制，培养在闵行校区。中法联合培养方向仅推免，未作为统考方向收录。各专业希望招收的本科专业背景及运动技能要求请核对备注。",
+      "sourceIds": [
+        "normal-ecnu-040301"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-9337676decfac868"
+    },
+    {
+      "school": "华东师范大学",
+      "province": "上海",
+      "department": "体育与健康学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）；346体育综合（运动训练学、学校体育学、运动生理学、体育心理学）"
+      ],
+      "notes": "普通方向招收统考，全日制，培养在闵行校区。中法联合培养方向仅推免，未作为统考方向收录。各专业希望招收的本科专业背景及运动技能要求请核对备注。",
+      "sourceIds": [
+        "normal-ecnu-040302"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-fbbe6e4a4dd582fc"
+    },
+    {
+      "school": "华东师范大学",
+      "province": "上海",
+      "department": "体育与健康学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）；346体育综合（运动训练学、学校体育学、运动生理学、体育心理学）"
+      ],
+      "notes": "普通方向招收统考，全日制，培养在闵行校区。各专业希望招收的本科专业背景及运动技能要求请核对备注。",
+      "sourceIds": [
+        "normal-ecnu-040303"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-f4267cedfb92eee1"
+    },
+    {
+      "school": "华东师范大学",
+      "province": "上海",
+      "department": "体育与健康学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）；346体育综合（运动训练学、学校体育学、运动生理学、体育心理学）"
+      ],
+      "notes": "普通方向招收统考，全日制，培养在闵行校区。各专业希望招收的本科专业背景及运动技能要求请核对备注。",
+      "sourceIds": [
+        "normal-ecnu-040304"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-139122f0c6dd635e"
+    },
+    {
+      "school": "华东师范大学",
+      "province": "上海",
+      "department": "体育与健康学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合（运动训练学、学校体育学、运动生理学、体育心理学）"
+      ],
+      "notes": "普通方向招收统考，全日制，培养在闵行校区。各专业希望招收的本科专业背景及运动技能要求请核对备注。",
+      "sourceIds": [
+        "normal-ecnu-045201"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-7456d296d9209f58"
+    },
+    {
+      "school": "华东师范大学",
+      "province": "上海",
+      "department": "体育与健康学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合（运动训练学、学校体育学、运动生理学、体育心理学）"
+      ],
+      "notes": "普通方向招收统考，全日制，培养在闵行校区。各专业希望招收的本科专业背景及运动技能要求请核对备注。",
+      "sourceIds": [
+        "normal-ecnu-045202"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-3e29698af69a2d55"
+    },
+    {
+      "school": "华东师范大学",
+      "province": "上海",
+      "department": "体育与健康学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合（运动训练学、学校体育学、运动生理学、体育心理学）"
+      ],
+      "notes": "普通方向招收统考，全日制，培养在闵行校区。各专业希望招收的本科专业背景及运动技能要求请核对备注。",
+      "sourceIds": [
+        "normal-ecnu-045204"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-11bbc0971423cd1f"
+    },
+    {
+      "school": "华南理工大学",
+      "province": "广东",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [],
+      "notes": "官方统考可用计划表列9人；详细考试科目本次未核对。未把旧年度040300自动迁入。",
+      "sourceIds": [
+        "uni-scut-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-dc0db12117088d2e"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语一；611体育学综合"
+      ],
+      "notes": "附件1第13页；全日制学术学位，学制三年。招生学院待核实。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-895b813d81ea29b9"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语一；611体育学综合"
+      ],
+      "notes": "附件1第13页；全日制学术学位，学制三年。招生学院待核实。目录分生物化学、生物力学两个研究方向，初试科目一致。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-166f80598a925a42"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语一；611体育学综合"
+      ],
+      "notes": "附件1第13页；全日制学术学位，学制三年。招生学院待核实。复试涉及专项技术考核，具体要求见原文。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-e598bc042f1d820f"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语一；611体育学综合"
+      ],
+      "notes": "附件1第13页；全日制学术学位，学制三年。招生学院待核实。复试涉及专项技术考核，具体要求见原文。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-292eef462ed1cd30"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "0403Z1",
+      "program": "运动康复学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语一；611体育学综合"
+      ],
+      "notes": "附件1第13页；全日制学术学位，学制三年。招生学院待核实。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-37893397d95a5bcc"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "0403Z2",
+      "program": "体育管理学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语一；611体育学综合"
+      ],
+      "notes": "附件1第13页；全日制学术学位，学制三年。招生学院待核实。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-a71796844b24858d"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "0403Z3",
+      "program": "体育运动心理学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语一；611体育学综合"
+      ],
+      "notes": "附件1第13页；全日制学术学位，学制三年。招生学院待核实。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-5db5f9fad947b7c8"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "0403Z4",
+      "program": "足球裁判学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语一；611体育学综合"
+      ],
+      "notes": "附件1第13页；全日制学术学位，学制三年。招生学院待核实。复试涉及专项技术考核，具体要求见原文。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-6449e4d96626393c"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语二；346体育综合"
+      ],
+      "notes": "附件1第14页；招生学院待核实。全日制专业学位，学制二年。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-683719bb50ef30bb"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语二；346体育综合"
+      ],
+      "notes": "附件1第14页；招生学院待核实。非全日制专业学位，学制三年，原则上只招在职定向就业人员。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-021bb3b4e63b1783"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语二；346体育综合"
+      ],
+      "notes": "附件1第14页；招生学院待核实。全日制专业学位，学制二年。目录含运动训练、运动防护与康复两个研究方向。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-43b7fe706c1f556f"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语二；346体育综合"
+      ],
+      "notes": "附件1第14页；招生学院待核实。非全日制专业学位，学制三年，原则上只招在职定向就业人员。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-3074bbea681d9761"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "045203",
+      "program": "竞赛组织",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语二；346体育综合"
+      ],
+      "notes": "附件1第14页；招生学院待核实。非全日制专业学位，学制三年，原则上只招在职定向就业人员。具有毕业后工作年限要求，须核对简章报考条件。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-b296c916ec8f48a0"
+    },
+    {
+      "school": "南京体育学院",
+      "province": "江苏",
+      "department": "",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语二；346体育综合"
+      ],
+      "notes": "附件1第14页；招生学院待核实。非全日制专业学位，学制三年，原则上只招在职定向就业人员。",
+      "sourceIds": [
+        "sports-nsi-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-44e2bdd8b2b530d5"
+    },
+    {
+      "school": "同济大学",
+      "province": "上海",
+      "department": "体育部（国际足球学院）",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；203日语或204英语（二）或242德语；346体育综合"
+      ],
+      "notes": "全日制方向01—06，学制2.5年；非全日制方向07—09，学制3年；不接收同等学力考生。具体复试科目按方向区分。",
+      "sourceIds": [
+        "uni-tongji-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-c00182254c4c1ac8"
+    },
+    {
+      "school": "同济大学",
+      "province": "上海",
+      "department": "体育部（国际足球学院）",
+      "code": "045200",
+      "program": "体育",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；203日语或204英语（二）或242德语；346体育综合"
+      ],
+      "notes": "全日制方向01—06，学制2.5年；非全日制方向07—09，学制3年；不接收同等学力考生。具体复试科目按方向区分。",
+      "sourceIds": [
+        "uni-tongji-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-e34e603f4ad5c21f"
+    },
+    {
+      "school": "安徽师范大学",
+      "province": "安徽",
+      "department": "体育学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）；346体育综合（运动生理学、学校体育学）"
+      ],
+      "notes": "不招收同等学力；045200全日制设体育教学、运动训练方向；045201为非全日制定向就业，不能与全日制代码混用。",
+      "sourceIds": [
+        "normal-ahnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-d75a7dd1cd0c2d56"
+    },
+    {
+      "school": "安徽师范大学",
+      "province": "安徽",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合（体育教学方向为运动生理学、学校体育学；运动训练方向为运动生理学、运动训练学）"
+      ],
+      "notes": "不招收同等学力；045200全日制设体育教学、运动训练方向；045201为非全日制定向就业，不能与全日制代码混用。",
+      "sourceIds": [
+        "normal-ahnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-4dd01459c46ba935"
+    },
+    {
+      "school": "安徽师范大学",
+      "province": "安徽",
+      "department": "体育学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合（运动生理学、学校体育学）"
+      ],
+      "notes": "不招收同等学力；045200全日制设体育教学、运动训练方向；045201为非全日制定向就业，不能与全日制代码混用。",
+      "sourceIds": [
+        "normal-ahnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-b6cc77e854c5bcfb"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101政治；201英语一；701专业基础综合（一）：体育概论、体育社会学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-48c33415c8b9f0c7"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101政治；201英语一；702专业基础综合（二）：运动生理学、运动解剖学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-71b00e4e1a1247df"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101政治；201英语一；703专业基础综合（三）：运动生理学、运动训练学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-086ccf0cc5252dc0"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101政治；201英语一；703专业基础综合（三）：运动生理学、运动训练学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-1fe6e33c4c85f6f7"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "0403Z2",
+      "program": "运动康复学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101政治；201英语一；704专业基础综合（四）：康复功能评定学为主、物理治疗学为辅；运动解剖学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-3f8bf26e4581b977"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "0403Z2",
+      "program": "运动康复学",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101政治；201英语一；704专业基础综合（四）：康复功能评定学为主、物理治疗学为辅；运动解剖学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-3bbaa34706af30d5"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101政治；204英语二；346体育综合：运动生理学、运动训练学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-281a7ba93eedcfd1"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101政治；204英语二；346体育综合：运动生理学、运动训练学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-d3d7395c2e0de5e9"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101政治；204英语二；346体育综合：运动生理学、运动训练学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-ff5473d74ed3fb81"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101政治；204英语二；346体育综合：运动生理学、运动训练学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-8f81813426cb32ad"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101政治；204英语二；346体育综合：运动生理学、运动训练学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-032929a056564e7c"
+    },
+    {
+      "school": "山东体育学院",
+      "province": "山东",
+      "department": "",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "part",
+      "year": 2027,
+      "exams": [
+        "101政治；204英语二；346体育综合：运动生理学、运动训练学"
+      ],
+      "notes": "官网目录注：报名只选择专业，不选择研究方向。招生学院待核实；报考条件、跨专业加试另核招生章程。",
+      "sourceIds": [
+        "sports-sdpei-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-30ba0018d8192577"
+    },
+    {
+      "school": "江西师范大学",
+      "province": "江西",
+      "department": "体育学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "notes": "目录计划含拟推免。045200下设体育教学、运动训练、运动防护与康复方向；专业代码保留为045200，不按方向拆成其他代码。",
+      "sourceIds": [
+        "normal-jxnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-c4ea8267c9382262"
+    },
+    {
+      "school": "江西师范大学",
+      "province": "江西",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "notes": "目录计划含拟推免。045200下设体育教学、运动训练、运动防护与康复方向；专业代码保留为045200，不按方向拆成其他代码。",
+      "sourceIds": [
+        "normal-jxnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-69b22f028458378a"
+    },
+    {
+      "school": "河南师范大学",
+      "province": "河南",
+      "department": "体育学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）；346体育综合"
+      ],
+      "notes": "专业条目见PDF第4—5页；学术学位全日制口径见同年招生章程，专业学位体育教学、运动训练、社会体育指导目录注明仅招全日制。",
+      "sourceIds": [
+        "normal-htu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-8c132c27df9aad50"
+    },
+    {
+      "school": "河南师范大学",
+      "province": "河南",
+      "department": "体育学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "notes": "专业条目见PDF第4—5页；学术学位全日制口径见同年招生章程，专业学位体育教学、运动训练、社会体育指导目录注明仅招全日制。",
+      "sourceIds": [
+        "normal-htu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-46c2748cdaf0d106"
+    },
+    {
+      "school": "河南师范大学",
+      "province": "河南",
+      "department": "体育学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "notes": "专业条目见PDF第4—5页；学术学位全日制口径见同年招生章程，专业学位体育教学、运动训练、社会体育指导目录注明仅招全日制。",
+      "sourceIds": [
+        "normal-htu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-2de9436c28869738"
+    },
+    {
+      "school": "河南师范大学",
+      "province": "河南",
+      "department": "体育学院",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "notes": "专业条目见PDF第4—5页；学术学位全日制口径见同年招生章程，专业学位体育教学、运动训练、社会体育指导目录注明仅招全日制。",
+      "sourceIds": [
+        "normal-htu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-19038e9bb608197e"
+    },
+    {
+      "school": "河海大学",
+      "province": "江苏",
+      "department": "体育系",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "notes": "方向：体育教学、运动训练；目录全日制总计划11、其中推免6，非全日制统考计划0。复试加测体育专项能力。",
+      "sourceIds": [
+        "uni-hhu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-f4e41e3065c11d6c"
+    },
+    {
+      "school": "深圳大学",
+      "province": "广东",
+      "department": "体育学院",
+      "code": "040300",
+      "program": "体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [],
+      "notes": "目录拟招20人，包含推免；详细考试科目本次未逐项核对。",
+      "sourceIds": [
+        "uni-szu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-c1bd7c3719fa8b9e"
+    },
+    {
+      "school": "深圳大学",
+      "province": "广东",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [],
+      "notes": "目录拟招21人，包含推免；详细考试科目本次未逐项核对。",
+      "sourceIds": [
+        "uni-szu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-e310c1362f9d6f2a"
+    },
+    {
+      "school": "深圳大学",
+      "province": "广东",
+      "department": "城市体育研究院",
+      "code": "045200",
+      "program": "体育",
+      "study": "part",
+      "year": 2027,
+      "exams": [],
+      "notes": "招生归属体育学院；目录拟招50人；详细考试科目本次未逐项核对。",
+      "sourceIds": [
+        "uni-szu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-10ebe9a2add59bad"
+    },
+    {
+      "school": "福建师范大学",
+      "province": "福建",
+      "department": "体育科学学院",
+      "code": "040301",
+      "program": "体育人文社会学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）或203日语；615体育学专业基础综合"
+      ],
+      "notes": "本来源为全日制拟招生目录；体育教学、运动训练合并招生。",
+      "sourceIds": [
+        "normal-fjnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-0765647414e96ff7"
+    },
+    {
+      "school": "福建师范大学",
+      "province": "福建",
+      "department": "体育科学学院",
+      "code": "040302",
+      "program": "运动人体科学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）或203日语；615体育学专业基础综合"
+      ],
+      "notes": "本来源为全日制拟招生目录；体育教学、运动训练合并招生。",
+      "sourceIds": [
+        "normal-fjnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-aad89c7deaaf65ee"
+    },
+    {
+      "school": "福建师范大学",
+      "province": "福建",
+      "department": "体育科学学院",
+      "code": "040303",
+      "program": "体育教育训练学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）或203日语；615体育学专业基础综合"
+      ],
+      "notes": "本来源为全日制拟招生目录；体育教学、运动训练合并招生。",
+      "sourceIds": [
+        "normal-fjnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-286b28126ac3d0d1"
+    },
+    {
+      "school": "福建师范大学",
+      "province": "福建",
+      "department": "体育科学学院",
+      "code": "040304",
+      "program": "民族传统体育学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；201英语（一）或203日语；615体育学专业基础综合"
+      ],
+      "notes": "本来源为全日制拟招生目录；体育教学、运动训练合并招生。",
+      "sourceIds": [
+        "normal-fjnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-e02842a56ac00a7d"
+    },
+    {
+      "school": "福建师范大学",
+      "province": "福建",
+      "department": "体育科学学院",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；203日语或204英语（二）；346体育综合"
+      ],
+      "notes": "本来源为全日制拟招生目录；体育教学、运动训练合并招生。",
+      "sourceIds": [
+        "normal-fjnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-403aec1d8f2f509b"
+    },
+    {
+      "school": "福建师范大学",
+      "province": "福建",
+      "department": "体育科学学院",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；203日语或204英语（二）；346体育综合"
+      ],
+      "notes": "本来源为全日制拟招生目录；体育教学、运动训练合并招生。",
+      "sourceIds": [
+        "normal-fjnu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-2c8be58bafbad165"
+    },
+    {
+      "school": "西安体育学院",
+      "province": "陕西",
+      "department": "",
+      "code": "045201",
+      "program": "体育教学",
+      "study": "full",
+      "year": 2027,
+      "exams": [],
+      "notes": "仅据2027简章报考条件确认专业及全日制方式；学院、考试科目待读目录。简章对非体育学类本科专业报考有运动等级及证明材料要求，竞赛组织另有毕业后工作年限要求。",
+      "sourceIds": [
+        "sports-xaipe-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-8bab41a90f1d6f01"
+    },
+    {
+      "school": "西安体育学院",
+      "province": "陕西",
+      "department": "",
+      "code": "045202",
+      "program": "运动训练",
+      "study": "full",
+      "year": 2027,
+      "exams": [],
+      "notes": "仅据2027简章报考条件确认专业及全日制方式；学院、考试科目待读目录。简章对非体育学类本科专业报考有运动等级及证明材料要求，竞赛组织另有毕业后工作年限要求。",
+      "sourceIds": [
+        "sports-xaipe-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-45ca8354618e66a7"
+    },
+    {
+      "school": "西安体育学院",
+      "province": "陕西",
+      "department": "",
+      "code": "045203",
+      "program": "竞赛组织",
+      "study": "full",
+      "year": 2027,
+      "exams": [],
+      "notes": "仅据2027简章报考条件确认专业及全日制方式；学院、考试科目待读目录。简章对非体育学类本科专业报考有运动等级及证明材料要求，竞赛组织另有毕业后工作年限要求。",
+      "sourceIds": [
+        "sports-xaipe-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-34459ce4c29db54c"
+    },
+    {
+      "school": "西安体育学院",
+      "province": "陕西",
+      "department": "",
+      "code": "045204",
+      "program": "社会体育指导",
+      "study": "full",
+      "year": 2027,
+      "exams": [],
+      "notes": "仅据2027简章报考条件确认专业及全日制方式；学院、考试科目待读目录。简章对非体育学类本科专业报考有运动等级及证明材料要求，竞赛组织另有毕业后工作年限要求。",
+      "sourceIds": [
+        "sports-xaipe-2027"
+      ],
+      "level": "index",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-0e8d0e6a96bf6e1f"
+    },
+    {
+      "school": "重庆大学",
+      "province": "重庆",
+      "department": "体育学院",
+      "code": "045200",
+      "program": "体育",
+      "study": "full",
+      "year": 2027,
+      "exams": [
+        "101思想政治理论；204英语（二）；346体育综合"
+      ],
+      "notes": "方向：体育教学、运动训练；目录普通计划14人，公招4、推免10；实际名额可调整。",
+      "sourceIds": [
+        "uni-cqu-2027"
+      ],
+      "level": "detail",
+      "schoolCode": "",
+      "directions": [],
+      "id": "sports-2eacf84eaacbca7c"
+    }
+  ],
+  "pending": [
+    {
+      "school": "北京体育大学",
+      "reason": "2027统考硕士简章已由官网搜索索引定位，正文访问返回502；未读取专业目录，不能用留学生或博士目录代填。",
+      "url": "https://zs.bsu.edu.cn/yjszsw/sszs/zsjz/04f337337c43482385645aeb1ac105ec.htm"
+    },
+    {
+      "school": "上海体育大学",
+      "reason": "2027硕士简章官方地址返回脚本验证页面，无可读招生目录；未执行验证绕过，待人工打开核对。",
+      "url": "https://yjsc.sus.edu.cn/info/1069/3941.htm"
+    },
+    {
+      "school": "首都体育学院",
+      "reason": "2027官方简章可由官网主页定位；正文及附件访问403/不稳定，专业细目未核实。",
+      "url": "https://gs.cupes.edu.cn/zsgz/zsjz/842b67cb782744039425268e6d1d715c.htm"
+    },
+    {
+      "school": "天津体育学院",
+      "reason": "已读2027官网简章，专业目录附件需验证码未读取；全日制招生，简章明确体育教学/运动训练有河北体育学院联合培养方向，不能据此视为完整招生目录。",
+      "url": "https://yjsb.tjus.edu.cn/info/1004/4611.htm"
+    },
+    {
+      "school": "沈阳体育学院",
+      "reason": "已读2027官方章程，确认全部全日制；目录附件正文未取得，章程介绍的学位授权不直接作为逐专业招生确认。",
+      "url": "https://yjs.syty.edu.cn/info/1010/2893.htm"
+    },
+    {
+      "school": "吉林体育学院",
+      "reason": "多次检索找到2027全日制简章转载与官方域名jlsu.edu.cn，但本次未定位可读官方具体简章及RAR目录。",
+      "url": "https://www.jlsu.edu.cn/"
+    },
+    {
+      "school": "哈尔滨体育学院",
+      "reason": "2027官方简章在PDF附件，下载要求验证码，本次未读取附件。",
+      "url": "https://www.hrbipe.edu.cn/yjsy/info/1011/1697.htm"
+    },
+    {
+      "school": "武汉体育学院",
+      "reason": "已定位2027官方简章，访问超时/连接重置；专业目录附件全文未读取。",
+      "url": "https://yjsy.whsu.edu.cn/info/1062/29645.htm"
+    },
+    {
+      "school": "广州体育学院",
+      "reason": "已定位2027官方简章及内嵌PDF，但PDF访问403/超时，本次未读目录全文；官方提示可作为特殊报考条件补核入口。",
+      "url": "https://grad.gzsport.edu.cn/index.php?id=869&s=index/show/index"
+    },
+    {
+      "school": "成都体育学院",
+      "reason": "已读2027官方章程PDF，确认全日制；专业目录是另一附件，本次未取得全文，不把章程当完整目录。",
+      "url": "https://yjs.cdsu.edu.cn/info/1046/45166.htm"
+    },
+    {
+      "school": "河北体育学院",
+      "reason": "天津体育学院2027官方简章确认联合培养方向，但本次未确认河北体育学院作为独立招生单位2027招生；不要将联合培养单位重复计为独立招生单位。",
+      "url": "https://yjsb.tjus.edu.cn/info/1004/4611.htm"
+    },
+    {
+      "school": "郑州大学体育学院",
+      "reason": "本次未定位2027独立招生目录；须与郑州大学体育学院（校本部体育学院）及河南体育学院更名关系核对，不能仅凭旧名称重复计校。",
+      "url": ""
+    },
+    {
+      "school": "吉林大学",
+      "reason": "已找到2027统考章程和全/非全目录附件，但附件下载页未能读取正文；不以推免目录替代。",
+      "url": "https://yzb.jlu.edu.cn/info/1047/3678.htm"
+    },
+    {
+      "school": "山东大学",
+      "reason": "2027统考目录入口已发布，但动态详情本次未读取；不能用2027推免或2025目录替代。",
+      "url": "https://yz.sdu.edu.cn/info/1022/1491.htm"
+    },
+    {
+      "school": "北京大学",
+      "reason": "找到2027硕士目录发布入口，尚未核对体育统考具体条目。",
+      "url": "https://admission.pku.edu.cn/zsxx/sszs/index.htm"
+    },
+    {
+      "school": "西北工业大学",
+      "reason": "检索到2027推免学科清单，未核对统考目录，未录入为统考确认。",
+      "url": "https://yzb.nwpu.edu.cn/info/1174/10478.htm"
+    },
+    {
+      "school": "郑州大学",
+      "reason": "已找到2027统考动态目录入口，尚未逐项读取体育学院条目。",
+      "url": "https://yz.zzu.edu.cn/info/1092/2433.htm"
+    },
+    {
+      "school": "华中科技大学",
+      "reason": "2027官方目录可访问，但默认只显示首批院系，体育条目尚未读取。",
+      "url": "https://yanzhao.hust.edu.cn/Master/Zsml_View.aspx"
+    },
+    {
+      "school": "苏州大学",
+      "reason": "仅核对到2027导师招生上岗通知，不能据此推定统考具体专业和学习方式。",
+      "url": "https://tyxy.suda.edu.cn/13/4c/c8839a725836/page.htm"
+    },
+    {
+      "school": "四川大学",
+      "reason": "2027硕士章程已发布，体育学院具体统考专业尚未读取；推免通知说2027仅体育专硕，仍需核对统考目录。",
+      "url": "https://yz.scu.edu.cn/zsxx/Details/a9e04641-aa5f-401f-892e-f069c0f8ecb2"
+    },
+    {
+      "school": "华南师范大学",
+      "reason": "2027官方目录入口已找到；动态专业详情访问403，学院/学习方式/科目未完成核验。",
+      "url": "https://yz.scnu.edu.cn/a/20260928/686.html"
+    },
+    {
+      "school": "陕西师范大学",
+      "reason": "2027章程及目录xlsx附件已找到；附件下载返回HTML，专业详情未读取。",
+      "url": "https://yz.snnu.edu.cn/info/1008/8311.htm"
+    },
+    {
+      "school": "湖南师范大学",
+      "reason": "2027章程及考试大纲已找到；未完成正式专业目录详情核验。",
+      "url": "https://yjsy.hunnu.edu.cn/info/1027/16364.htm"
+    },
+    {
+      "school": "沈阳师范大学",
+      "reason": "2027正式目录入口已找到；PDF访问超时及证书链失败，未录入未读详情。",
+      "url": "https://yjs.synu.edu.cn/2026/1013/c7913a117129/page.htm"
+    },
+    {
+      "school": "南京师范大学",
+      "reason": "官方站返回412；未完成2027专业详情核验。",
+      "url": "https://yjszs.njnu.edu.cn/"
+    }
+  ],
+  "history": [
+    {
+      "id": "bsu-2026-history",
+      "school": "北京体育大学",
+      "year": 2026,
+      "title": "北京体育大学2026年硕士研究生招生专业目录（历史入口）",
+      "url": "https://zs.bsu.edu.cn/docs/2025-10/82e64b3ee1af4dbd9bcb8367e2f82cae.pdf",
+      "note": "历史目录入口已定位，未在本次逐项提取；不用于替代2027年招生规则。"
+    }
+  ]
+}

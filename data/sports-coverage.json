@@ -1,0 +1,2511 @@
+{
+  "asOf": "2026-12-02",
+  "targetYear": 2027,
+  "nationalComplete": false,
+  "schoolCount": 57,
+  "entryCount": 188,
+  "unit": "学校、学院、专业代码及名称、学习方式、入学年份的组合；方向合并，非招生名额",
+  "levelCounts": {
+    "detail": 155,
+    "index": 32,
+    "lead": 1
+  },
+  "publicQueries": [
+    {
+      "endpoint": "zys",
+      "filters": {
+        "zydm": "",
+        "zymc": "",
+        "xwlx": "xs",
+        "mldm": "04",
+        "yjxkdm": "0403",
+        "xxfs": "",
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 38,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "zys",
+      "filters": {
+        "zydm": "",
+        "zymc": "",
+        "xwlx": "zyxw",
+        "mldm": "",
+        "yjxkdm": "0452",
+        "xxfs": "",
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 5,
+      "retrieved": 5,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 58,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10003",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10056",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10065",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 6,
+      "retrieved": 6,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10110",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10112",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 5,
+      "retrieved": 5,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10118",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10141",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10145",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10166",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040300",
+        "zymc": "体育学",
+        "dwdm": "10203",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 37,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10027",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10029",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 6,
+      "retrieved": 6,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10043",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10071",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 7,
+      "retrieved": 7,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10094",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 3,
+      "retrieved": 3,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10108",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 3,
+      "retrieved": 3,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10135",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10165",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10176",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040301",
+        "zymc": "体育人文社会学",
+        "dwdm": "10193",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 36,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10027",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 5,
+      "retrieved": 5,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10029",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 3,
+      "retrieved": 3,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10043",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 6,
+      "retrieved": 6,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10071",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10094",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 6,
+      "retrieved": 6,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10108",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 3,
+      "retrieved": 3,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10135",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10165",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10176",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040302",
+        "zymc": "运动人体科学",
+        "dwdm": "10193",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 39,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10027",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 5,
+      "retrieved": 5,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10029",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10043",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 5,
+      "retrieved": 5,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10071",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 5,
+      "retrieved": 5,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10094",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 8,
+      "retrieved": 8,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10108",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 5,
+      "retrieved": 5,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10135",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10136",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10165",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040303",
+        "zymc": "体育教育训练学",
+        "dwdm": "10176",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 12,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 35,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10027",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10029",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 3,
+      "retrieved": 3,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10043",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10071",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10094",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 3,
+      "retrieved": 3,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10108",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10135",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10165",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10176",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "040304",
+        "zymc": "民族传统体育学",
+        "dwdm": "10193",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "冰雪运动学",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "冰雪运动学",
+        "dwdm": "10233",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育产业管理",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育产业管理",
+        "dwdm": "10208",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育产业学",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育产业学",
+        "dwdm": "10653",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育工程学",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 3,
+      "retrieved": 3,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育工程学",
+        "dwdm": "10457",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育工程学",
+        "dwdm": "10522",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 5,
+      "retrieved": 5,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育工程学",
+        "dwdm": "10574",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育管理",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "0403Z1",
+        "zymc": "体育管理",
+        "dwdm": "10277",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 101,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10001",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10003",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10076",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10110",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10141",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10145",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10167",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10184",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 3,
+      "retrieved": 3,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10203",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045200",
+        "zymc": "体育",
+        "dwdm": "10222",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 3,
+      "retrieved": 3,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 117,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10008",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10027",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10029",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10043",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 15,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10052",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10054",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10065",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10071",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10094",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045201",
+        "zymc": "体育教学",
+        "dwdm": "10108",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 90,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10008",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10029",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10043",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 18,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10052",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10054",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10065",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10071",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 2,
+      "retrieved": 2,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10094",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10108",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045202",
+        "zymc": "运动训练",
+        "dwdm": "10112",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "045203",
+        "zymc": "竞赛组织",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": false,
+      "accessedAt": "2026-12-02",
+      "error": "None",
+      "complete": false
+    },
+    {
+      "endpoint": "zydws",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwmc": "",
+        "dwdm": "",
+        "ssdm": "",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 59,
+      "retrieved": 10,
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10029",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": false,
+      "accessedAt": "2026-12-02",
+      "error": "None",
+      "complete": false
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10043",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10071",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10118",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10120",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10169",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10176",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 4,
+      "retrieved": 4,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10201",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10205",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": true,
+      "accessedAt": "2026-12-02",
+      "total": 1,
+      "retrieved": 1,
+      "complete": true
+    },
+    {
+      "endpoint": "yjfxs",
+      "filters": {
+        "zydm": "045204",
+        "zymc": "社会体育指导",
+        "dwdm": "10208",
+        "xxfs": "",
+        "dwlxs": [
+          "all"
+        ],
+        "tydxs": "",
+        "jsggjh": "",
+        "jsxbjh": ""
+      },
+      "success": false,
+      "accessedAt": "2026-12-02",
+      "error": "None",
+      "complete": false
+    }
+  ],
+  "explicitLoginLimit": {
+    "endpoint": "zys/zydws",
+    "start": 10,
+    "response": "请登录",
+    "action": "停止继续分页，未改变筛选条件绕过限制"
+  },
+  "conflicts": [
+    {
+      "school": "天津体育学院",
+      "code": "040301",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    },
+    {
+      "school": "沈阳体育学院",
+      "code": "040301",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    },
+    {
+      "school": "天津体育学院",
+      "code": "040303",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    },
+    {
+      "school": "沈阳体育学院",
+      "code": "040303",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    },
+    {
+      "school": "沈阳体育学院",
+      "code": "040303",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    },
+    {
+      "school": "沈阳体育学院",
+      "code": "040303",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    },
+    {
+      "school": "沈阳体育学院",
+      "code": "040303",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    },
+    {
+      "school": "沈阳体育学院",
+      "code": "040303",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    },
+    {
+      "school": "沈阳体育学院",
+      "code": "040303",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    },
+    {
+      "school": "沈阳体育学院",
+      "code": "045204",
+      "reason": "同校同专业存在多个招生学院，分别计条，不合并。"
+    }
+  ],
+  "pending": [
+    {
+      "school": "北京体育大学",
+      "reason": "2027统考硕士简章已由官网搜索索引定位，正文访问返回502；未读取专业目录，不能用留学生或博士目录代填。",
+      "url": "https://zs.bsu.edu.cn/yjszsw/sszs/zsjz/04f337337c43482385645aeb1ac105ec.htm"
+    },
+    {
+      "school": "上海体育大学",
+      "reason": "2027硕士简章官方地址返回脚本验证页面，无可读招生目录；未执行验证绕过，待人工打开核对。",
+      "url": "https://yjsc.sus.edu.cn/info/1069/3941.htm"
+    },
+    {
+      "school": "首都体育学院",
+      "reason": "2027官方简章可由官网主页定位；正文及附件访问403/不稳定，专业细目未核实。",
+      "url": "https://gs.cupes.edu.cn/zsgz/zsjz/842b67cb782744039425268e6d1d715c.htm"
+    },
+    {
+      "school": "天津体育学院",
+      "reason": "已读2027官网简章，专业目录附件需验证码未读取；全日制招生，简章明确体育教学/运动训练有河北体育学院联合培养方向，不能据此视为完整招生目录。",
+      "url": "https://yjsb.tjus.edu.cn/info/1004/4611.htm"
+    },
+    {
+      "school": "沈阳体育学院",
+      "reason": "已读2027官方章程，确认全部全日制；目录附件正文未取得，章程介绍的学位授权不直接作为逐专业招生确认。",
+      "url": "https://yjs.syty.edu.cn/info/1010/2893.htm"
+    },
+    {
+      "school": "吉林体育学院",
+      "reason": "多次检索找到2027全日制简章转载与官方域名jlsu.edu.cn，但本次未定位可读官方具体简章及RAR目录。",
+      "url": "https://www.jlsu.edu.cn/"
+    },
+    {
+      "school": "哈尔滨体育学院",
+      "reason": "2027官方简章在PDF附件，下载要求验证码，本次未读取附件。",
+      "url": "https://www.hrbipe.edu.cn/yjsy/info/1011/1697.htm"
+    },
+    {
+      "school": "武汉体育学院",
+      "reason": "已定位2027官方简章，访问超时/连接重置；专业目录附件全文未读取。",
+      "url": "https://yjsy.whsu.edu.cn/info/1062/29645.htm"
+    },
+    {
+      "school": "广州体育学院",
+      "reason": "已定位2027官方简章及内嵌PDF，但PDF访问403/超时，本次未读目录全文；官方提示可作为特殊报考条件补核入口。",
+      "url": "https://grad.gzsport.edu.cn/index.php?id=869&s=index/show/index"
+    },
+    {
+      "school": "成都体育学院",
+      "reason": "已读2027官方章程PDF，确认全日制；专业目录是另一附件，本次未取得全文，不把章程当完整目录。",
+      "url": "https://yjs.cdsu.edu.cn/info/1046/45166.htm"
+    },
+    {
+      "school": "河北体育学院",
+      "reason": "天津体育学院2027官方简章确认联合培养方向，但本次未确认河北体育学院作为独立招生单位2027招生；不要将联合培养单位重复计为独立招生单位。",
+      "url": "https://yjsb.tjus.edu.cn/info/1004/4611.htm"
+    },
+    {
+      "school": "郑州大学体育学院",
+      "reason": "本次未定位2027独立招生目录；须与郑州大学体育学院（校本部体育学院）及河南体育学院更名关系核对，不能仅凭旧名称重复计校。",
+      "url": ""
+    },
+    {
+      "school": "吉林大学",
+      "reason": "已找到2027统考章程和全/非全目录附件，但附件下载页未能读取正文；不以推免目录替代。",
+      "url": "https://yzb.jlu.edu.cn/info/1047/3678.htm"
+    },
+    {
+      "school": "山东大学",
+      "reason": "2027统考目录入口已发布，但动态详情本次未读取；不能用2027推免或2025目录替代。",
+      "url": "https://yz.sdu.edu.cn/info/1022/1491.htm"
+    },
+    {
+      "school": "北京大学",
+      "reason": "找到2027硕士目录发布入口，尚未核对体育统考具体条目。",
+      "url": "https://admission.pku.edu.cn/zsxx/sszs/index.htm"
+    },
+    {
+      "school": "西北工业大学",
+      "reason": "检索到2027推免学科清单，未核对统考目录，未录入为统考确认。",
+      "url": "https://yzb.nwpu.edu.cn/info/1174/10478.htm"
+    },
+    {
+      "school": "郑州大学",
+      "reason": "已找到2027统考动态目录入口，尚未逐项读取体育学院条目。",
+      "url": "https://yz.zzu.edu.cn/info/1092/2433.htm"
+    },
+    {
+      "school": "华中科技大学",
+      "reason": "2027官方目录可访问，但默认只显示首批院系，体育条目尚未读取。",
+      "url": "https://yanzhao.hust.edu.cn/Master/Zsml_View.aspx"
+    },
+    {
+      "school": "苏州大学",
+      "reason": "仅核对到2027导师招生上岗通知，不能据此推定统考具体专业和学习方式。",
+      "url": "https://tyxy.suda.edu.cn/13/4c/c8839a725836/page.htm"
+    },
+    {
+      "school": "四川大学",
+      "reason": "2027硕士章程已发布，体育学院具体统考专业尚未读取；推免通知说2027仅体育专硕，仍需核对统考目录。",
+      "url": "https://yz.scu.edu.cn/zsxx/Details/a9e04641-aa5f-401f-892e-f069c0f8ecb2"
+    },
+    {
+      "school": "华南师范大学",
+      "reason": "2027官方目录入口已找到；动态专业详情访问403，学院/学习方式/科目未完成核验。",
+      "url": "https://yz.scnu.edu.cn/a/20260928/686.html"
+    },
+    {
+      "school": "陕西师范大学",
+      "reason": "2027章程及目录xlsx附件已找到；附件下载返回HTML，专业详情未读取。",
+      "url": "https://yz.snnu.edu.cn/info/1008/8311.htm"
+    },
+    {
+      "school": "湖南师范大学",
+      "reason": "2027章程及考试大纲已找到；未完成正式专业目录详情核验。",
+      "url": "https://yjsy.hunnu.edu.cn/info/1027/16364.htm"
+    },
+    {
+      "school": "沈阳师范大学",
+      "reason": "2027正式目录入口已找到；PDF访问超时及证书链失败，未录入未读详情。",
+      "url": "https://yjs.synu.edu.cn/2026/1013/c7913a117129/page.htm"
+    },
+    {
+      "school": "南京师范大学",
+      "reason": "官方站返回412；未完成2027专业详情核验。",
+      "url": "https://yjszs.njnu.edu.cn/"
+    }
+  ],
+  "notes": [
+    "来源查询失败不推断为不招生。",
+    "WAIT为服务端查询尚未完成，此次记录为缺口，未当作空结果。",
+    "学院为空的条目需用户核实后才能保存目标。",
+    "中南大学条目以考试大纲为线索，统考目录待核实。"
+  ]
+}

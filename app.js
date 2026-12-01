@@ -1,9 +1,12 @@
 import { VERSION, CATEGORIES, TYPES, SCOPES, STATUS, uid, today, safeUrl, escapeHtml as h, normalizeProject, normalizeEvidence, parseWorkspace, evidenceStatus, dimension, projectLabel, makePrompt, toMarkdown } from './lib/core.js';
+import { STUDIES, LEVELS, validateCatalog, filterCatalog, catalogEvidence } from './lib/catalog.js';
 
 const STORAGE = 'kaoyan-school-check:v1';
 const $ = selector => document.querySelector(selector);
 let state = { version: VERSION, projects: [] };
 let activeId = '', currentTab = 'report', compareLeft = '', compareRight = '', toastTimer;
+let catalog = null, catalogPage = 1;
+const CATALOG_PAGE_SIZE = 12;
 
 function notify(message) {
   const modalFeedback = document.querySelector('dialog[open] [data-feedback]');
@@ -74,7 +77,7 @@ function renderCompare() {
 }
 function openProject(edit = false) {
   $('#project-dialog [data-feedback]').hidden = true;
-  const form = $('#project-form'); form.reset(); form.elements.id.value = '';
+  const form = $('#project-form'); form.reset(); form.elements.id.value = ''; form.elements.catalogId.value = '';
   if (edit && active()) for (const field of ['id', 'school', 'department', 'program', 'code', 'study', 'year', 'question']) form.elements[field].value = active()[field];
   $('#project-dialog-title').textContent = edit ? '编辑目标项目' : '添加目标项目';
   $('#project-dialog').showModal();
@@ -114,6 +117,8 @@ document.addEventListener('click', async event => {
   try {
     if (button.dataset.close) $(`#${button.dataset.close}`).close();
     else if (button.dataset.action) await actions[button.dataset.action]?.();
+    else if (button.dataset.catalog) openCatalogProject(button.dataset.catalog);
+    else if (button.dataset.catalogPage) { catalogPage = Number(button.dataset.catalogPage); renderCatalog(); $('#catalog-result-count').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     else if (button.dataset.tab) switchTab(button.dataset.tab);
     else if (button.dataset.project) { activeId = button.dataset.project; switchTab('report'); render(); }
     else if (button.dataset.addCategory) openEvidence(button.dataset.addCategory);
@@ -133,7 +138,9 @@ $('#project-form').addEventListener('submit', event => {
     const values = Object.fromEntries(new FormData(event.currentTarget));
     const old = state.projects.find(p => p.id === values.id);
     if (!old && state.projects.length >= 30) throw new Error('最多保存30个项目，请先备份并移除不需要的项目');
-    const p = normalizeProject({ ...values, id: old?.id || uid(), demo: old?.demo || false, evidence: old?.evidence || [] });
+    const sourceEntry = !old && catalog?.entries.find(p => p.id === values.catalogId);
+    const importedEvidence = sourceEntry ? catalogEvidence(sourceEntry, catalog.sources, { ...values, code: values.code.trim().toUpperCase(), year: Number(values.year) }) : [];
+    const p = normalizeProject({ ...values, id: old?.id || uid(), demo: old?.demo || false, evidence: old?.evidence || importedEvidence });
     // A changed target must not silently inherit evidence from a different scope.
     const changedScope = old && ['school', 'department', 'program', 'code', 'study'].some(k => old[k] !== p[k]);
     if (changedScope && old.evidence.length) throw new Error('已有材料的项目不可更改学校、学院、专业或学习方式，请新建目标；年份和关注问题可修改。');
@@ -185,4 +192,39 @@ async function loadSources() {
     $('#source-list').innerHTML = sources.map(s => `<article class="source"><span class="tag">${h(s.kind)}</span><p><a href="${h(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${h(s.title)}</a></p><p>${h(s.note)}</p><small>开发时访问核对：${h(s.accessedAt)}；使用时请重新确认。</small></article>`).join('');
   } catch { $('#source-list').textContent = '资料入口暂时无法读取，请从学校研究生院官网或研招网查找。'; }
 }
-render(); loadSources();
+function openCatalogProject(id) {
+  const entry = catalog?.entries.find(p => p.id === id); if (!entry) return;
+  openProject();
+  const form = $('#project-form');
+  for (const key of ['school', 'department', 'program', 'code', 'year']) form.elements[key].value = entry[key];
+  form.elements.study.value = entry.study === 'unknown' ? '' : entry.study;
+  form.elements.catalogId.value = entry.id;
+  form.elements.question.value = '核对2027年报考条件、专业课、统考名额与复试规则；补查2024—2026年同专业的复试及拟录取材料。';
+  const feedback = $('#project-dialog [data-feedback]');
+  feedback.textContent = `${LEVELS[entry.level]}。请确认学院和学习方式后保存；目录来源会作为“尚未核对原文”的材料加入。`;
+  feedback.hidden = false;
+}
+function renderCatalog() {
+  if (!catalog) return;
+  const filters = Object.fromEntries(['degree', 'province', 'study', 'level'].map(key => [key, $(`#catalog-${key}`).value]));
+  filters.query = $('#catalog-search').value;
+  const results = filterCatalog(catalog.entries, filters), pages = Math.max(1, Math.ceil(results.length / CATALOG_PAGE_SIZE));
+  catalogPage = Math.min(Math.max(1, catalogPage), pages);
+  $('#catalog-result-count').textContent = `找到 ${new Set(results.map(p => p.school)).size} 所院校 · ${results.length} 条记录（学院、专业和学习方式分别计条）`;
+  $('#catalog-results').innerHTML = results.length ? results.slice((catalogPage - 1) * CATALOG_PAGE_SIZE, catalogPage * CATALOG_PAGE_SIZE).map(p => `<article class="catalog-card"><div class="catalog-card-top"><span class="tag">${p.code.startsWith('0403') ? '学硕' : '专硕'} · ${p.year}</span><span class="quiet">${h(p.province || '地区待核实')}</span></div><h3>${h(p.school)}</h3><p class="catalog-program">${h(p.program)} <code>${h(p.code)}</code></p><p class="quiet">${h(p.department || '招生学院待核实')} · ${STUDIES[p.study]}</p><p class="catalog-level">${LEVELS[p.level]}</p><details><summary>查看科目与官方出处</summary><p><strong>已收集的初试科目</strong><br>${p.exams.length ? p.exams.map(h).join('<br>') : '本次尚未核实，不能套用其他学校科目。'}</p>${p.directions.length ? `<p><strong>已读取方向</strong><br>${p.directions.map(h).join('、')}<br><small>可能只覆盖公开页面部分方向，请查看原文。</small></p>` : ''}<p>${h(p.notes || '报考条件、名额和复试办法需另行核对。')}</p>${p.sourceIds.map(id => { const s = catalog.sources.find(s => s.id === id); return `<p class="catalog-source"><a href="${h(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${h(s.title)}</a><br><small>${s.year} 年 · 收集于 ${h(s.accessedAt)} · ${s.readLevel === 'full' ? '已读对应条目' : s.readLevel === 'index' ? '仅目录入口' : '仅检索线索'}</small>${s.note ? `<br><span>${h(s.note)}</span>` : ''}</p>`; }).join('')}</details><button class="secondary" data-catalog="${h(p.id)}">加入我的核查目标</button></article>`).join('') : '<p class="catalog-empty">没有匹配记录。可减少筛选条件；当前目录尚未覆盖全国所有招生院校。</p>';
+  $('#catalog-pagination').innerHTML = `<button class="secondary" data-catalog-page="${catalogPage - 1}" ${catalogPage <= 1 ? 'disabled' : ''}>上一页</button><span>第 ${catalogPage} / ${pages} 页</span><button class="secondary" data-catalog-page="${catalogPage + 1}" ${catalogPage >= pages ? 'disabled' : ''}>下一页</button>`;
+}
+async function loadCatalog() {
+  try {
+    const response = await fetch('./data/sports-2027.json'); if (!response.ok) throw new Error();
+    catalog = validateCatalog(await response.json());
+    const schools = new Set(catalog.entries.map(p => p.school)).size;
+    $('#catalog-summary').textContent = `截至 ${catalog.asOf} · 已收录 ${schools} 所院校、${catalog.entries.length} 条记录。${catalog.coverage.description}`;
+    $('#catalog-province').innerHTML += [...new Set(catalog.entries.map(p => p.province).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'zh-CN')).map(p => `<option value="${h(p)}">${h(p)}</option>`).join('');
+    $('#catalog-coverage').innerHTML = `<p>${h(catalog.coverage.detail)}</p><p>本次另有 ${catalog.pending.length} 所院校存在已记录的详情缺口（部分院校已收录其他条目）。</p><ul>${catalog.pending.map(p => `<li>${h(p.school)}：${h(p.reason)}${safeUrl(p.url) ? ` <a href="${h(safeUrl(p.url))}" target="_blank" rel="noopener noreferrer">核查入口</a>` : ''}</li>`).join('')}</ul><h3>历史资料入口</h3>${catalog.history.map(s => `<p><a href="${h(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${h(s.title)}</a><br><small>${h(s.note)}</small></p>`).join('')}<p><a href="./data/sports-coverage.json" target="_blank" rel="noopener">查看检索覆盖台账</a>（包含未完成的查询与缺失范围）</p>`;
+    renderCatalog();
+  } catch { $('#catalog-summary').textContent = '体育目录暂时无法读取，请刷新重试；你仍可使用下方工作台自行整理资料。'; }
+}
+for (const key of ['search', 'degree', 'province', 'study', 'level']) $(`#catalog-${key}`).addEventListener(key === 'search' ? 'input' : 'change', () => { catalogPage = 1; renderCatalog(); });
+$('#catalog-reset').addEventListener('click', () => { for (const key of ['search', 'degree', 'province', 'study', 'level']) $(`#catalog-${key}`).value = ''; catalogPage = 1; renderCatalog(); });
+render(); loadSources(); loadCatalog();
