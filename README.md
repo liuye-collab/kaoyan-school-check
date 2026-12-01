@@ -2,6 +2,8 @@
 
 **把学长查学校的过程，做成可以复用的工具。** 免费开源的考研择校核查工作台与 AI Skill。
 
+**[打开在线工作台](https://liuye-collab.github.io/kaoyan-school-check/)** · [查看 Skill](skills/kaoyan-school-check)
+
 ![择校有据桌面预览](docs/preview.jpg)
 
 输入具体招生项目，按专业课与成绩、一志愿与调剂、复试规则、报考条件、时间安排整理材料；保留来源、适用年份、范围与不确定性。
